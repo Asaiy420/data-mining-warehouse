@@ -1,0 +1,251 @@
+LOG_ID,EVENT_DATE,CITY,STORE_ADDRESS,PRODUCT,UNITS,PRICE_PER_UNIT,GENDER,AGE,PAYMENT
+CSV_00000,2023-07-20,Edinburgh,19 Princes St,TV,QTY_ERR,1093.1740523699714,Female,51,Cash
+CSV_00001,2022-03-11,Edinburgh,19 Princes St,TV,3,703.2803415815155,Female,21,Debit Card
+CSV_00002,2022-08-15,Edinburgh,19 Princes St,Headphones,4,526.4411170845269,Male,57,Debit Card
+CSV_00003,2022-07-07,Manchester,5 Arndale Centre,Headphones,6,520.2777516006307,Male,24,Cash
+CSV_00004,2023-06-20,Bristol,44 Clifton Rd,Smartphone,7,858.9903450606942,Male,48,Debit Card
+CSV_00005,2022-03-17,Birmingham,7 Broad St,TV,6,1471.1507047138325,Male,48,Debit Card
+CSV_00006,2023-04-26,Edinburgh,19 Princes St,Headphones,7,494.2752029968732,Male,45,Debit Card
+CSV_00007,2023-02-05,London,8 Canary Wharf,Smartphone,6,917.8837835331724,Female,64,Debit Card
+CSV_00008,2023-02-04,Birmingham,10 Bullring,Tablet,7,195.16200501382298,Male,27,Credit Card
+CSV_00009,2023-09-22,Bristol,6 Cabot Circus,Smartphone,1,1016.2730040321203,Male,62,Debit Card
+CSV_00010,2023-08-04,Birmingham,10 Bullring,Headphones,3,638.7725017798115,Female,66,Cash
+CSV_00011,2022-09-17,Bristol,44 Clifton Rd,Laptop,4,1064.7028911580244,Female,52,Cash
+CSV_00012,2023-11-17,Edinburgh,19 Princes St,TV,6,110.1590530318507,Male,48,Cash
+CSV_00013,2023-02-18,Bristol,44 Clifton Rd,Tablet,8,318.72909397744957,Male,45,Credit Card
+CSV_00014,2023-07-10,Manchester,5 Arndale Centre,Laptop,9,680.1139098774149,Female,60,Credit Card
+CSV_00015,2023-11-21,Birmingham,10 Bullring,Laptop,9,1134.9723618905941,Female,32,Credit Card
+CSV_00016,2022-07-18,Edinburgh,3 Royal Mile,Smartphone,8,-16.387393142361972,Female,31,Cash
+CSV_00017,2022-05-11,Manchester,5 Arndale Centre,Headphones,5,216.95621241558422,Female,66,Debit Card
+CSV_00018,2023-03-21,London,14 Oxford St,Smartphone,5,-64.7437435239933,Male,21,Debit Card
+CSV_00019,2022-10-16,London,14 Oxford St,Laptop,7,1468.8269152017697,Male,51,Credit Card
+CSV_00020,2023-06-13,London,8 Canary Wharf,Smartphone,7,30.760553194845215,Female,51,Cash
+CSV_00021,2022-04-22,Bristol,6 Cabot Circus,Laptop,5,970.4357397265733,Female,33,Debit Card
+CSV_00022,2022-10-21,Edinburgh,19 Princes St,Headphones,8,469.5573980717644,Male,68,Debit Card
+CSV_00023,2022-03-09,Bristol,44 Clifton Rd,TV,4,1106.5722885058624,Male,57,Cash
+CSV_00024,2022-01-26,Edinburgh,3 Royal Mile,Tablet,9,-56.53212603910429,Male,20,Cash
+CSV_00025,2023-03-12,Edinburgh,3 Royal Mile,Laptop,3,1215.3650569603608,Female,60,Debit Card
+CSV_00026,2022-01-08,Birmingham,7 Broad St,Headphones,8,470.6735586268236,Male,53,Cash
+CSV_00027,2023-04-13,London,8 Canary Wharf,Headphones,8,1169.2181607012071,Male,33,Debit Card
+CSV_00028,2023-05-01,Birmingham,10 Bullring,Headphones,2,856.9802069904288,Male,25,Cash
+CSV_00029,2023-01-01,Birmingham,7 Broad St,Tablet,5,1270.9982977201505,Male,29,Debit Card
+CSV_00030,2023-11-01,Bristol,6 Cabot Circus,TV,7,416.8179174179421,Female,55,Credit Card
+CSV_00031,2022-12-19,Birmingham,7 Broad St,Smartphone,5,1050.9657957906536,Female,43,Credit Card
+CSV_00032,2023-03-10,Birmingham,7 Broad St,Headphones,9,1036.3884777972985,Female,28,Credit Card
+CSV_00033,2022-08-14,Edinburgh,19 Princes St,Tablet,9,1225.1988038995494,Female,47,Credit Card
+CSV_00034,2023-02-21,Edinburgh,3 Royal Mile,Headphones,8,572.18996455636,Female,58,Debit Card
+CSV_00035,2023-10-24,Manchester,5 Arndale Centre,Laptop,9,1246.316084935616,Male,47,Debit Card
+CSV_00036,2022-09-29,Birmingham,7 Broad St,Smartphone,1,420.1664246907184,Female,45,Debit Card
+CSV_00037,2023-10-02,Edinburgh,3 Royal Mile,TV,1,444.6081482666798,Female,42,Debit Card
+CSV_00038,2022-10-29,Birmingham,7 Broad St,Headphones,9,1401.2877095175722,Female,34,Debit Card
+CSV_00039,2023-10-08,Birmingham,10 Bullring,TV,2,-99.69856070946896,Male,44,Credit Card
+CSV_00040,2023-10-21,Bristol,44 Clifton Rd,Tablet,8,1183.7669266548228,Male,37,Cash
+CSV_00041,2022-03-24,Manchester,31 Deansgate,TV,6,1357.2322586302644,Female,36,Cash
+CSV_00042,2022-03-14,Edinburgh,3 Royal Mile,Tablet,7,905.1809767412502,Male,36,Debit Card
+CSV_00043,2022-10-13,Bristol,6 Cabot Circus,Tablet,4,-80.15354195629634,Female,69,Cash
+CSV_00044,2022-11-30,Bristol,44 Clifton Rd,Smartphone,3,858.0932742135863,Male,21,Credit Card
+CSV_00045,2022-05-07,Bristol,6 Cabot Circus,TV,6,26.35065950532578,Male,66,Credit Card
+CSV_00046,2023-10-23,Birmingham,10 Bullring,Tablet,2,303.69159974305046,Male,20,Cash
+CSV_00047,2022-11-20,Bristol,6 Cabot Circus,Headphones,9,1226.8588789068087,Female,49,Cash
+CSV_00048,2023-07-13,Edinburgh,3 Royal Mile,Headphones,6,863.0774896242106,Female,69,Cash
+CSV_00049,2023-10-31,Birmingham,10 Bullring,Headphones,6,279.8935493996901,Male,45,Credit Card
+CSV_00050,2022-07-13,Bristol,44 Clifton Rd,Tablet,3,861.0417064773694,Male,58,Cash
+CSV_00051,2022-10-10,Manchester,31 Deansgate,TV,QTY_ERR,282.17065664308427,Female,18,Cash
+CSV_00052,2022-05-22,Bristol,6 Cabot Circus,Headphones,1,615.9490261159325,Female,66,Cash
+CSV_00053,2023-07-09,London,14 Oxford St,Headphones,1,442.1770389420026,Male,66,Credit Card
+CSV_00054,2022-12-10,Birmingham,10 Bullring,Laptop,6,355.29968282063606,Male,41,Cash
+CSV_00055,2023-07-05,Birmingham,10 Bullring,Smartphone,7,980.6723320753426,Female,36,Debit Card
+CSV_00056,2022-01-19,Bristol,44 Clifton Rd,Headphones,1,1311.613689751756,Male,62,Cash
+CSV_00057,2023-03-29,Bristol,44 Clifton Rd,TV,7,1280.6088046598597,Female,40,Credit Card
+CSV_00058,2022-11-20,London,8 Canary Wharf,Headphones,4,1180.5678064374506,Female,35,Cash
+CSV_00059,2022-11-28,Edinburgh,19 Princes St,Smartphone,8,413.72975533928025,Male,56,Credit Card
+CSV_00060,2022-09-23,London,8 Canary Wharf,Headphones,2,917.7536742552675,Female,26,Cash
+CSV_00061,2023-09-21,Birmingham,7 Broad St,Tablet,4,747.98643668227,Male,33,Credit Card
+CSV_00062,2023-02-23,London,22 Kings Road,Laptop,9,677.6007900761648,Male,32,Credit Card
+CSV_00063,2022-10-06,Bristol,44 Clifton Rd,Headphones,1,943.6666377471036,Female,38,Credit Card
+CSV_00064,2023-01-10,Manchester,5 Arndale Centre,Smartphone,4,390.1015980451403,Female,47,Credit Card
+CSV_00065,2022-12-26,Birmingham,10 Bullring,Smartphone,9,831.5179945505822,Female,53,Cash
+CSV_00066,2023-02-25,Edinburgh,19 Princes St,Laptop,5,1119.0509122118647,Male,37,Debit Card
+CSV_00067,2023-03-03,Manchester,5 Arndale Centre,Headphones,2,14.739022156241617,Female,28,Cash
+CSV_00068,2023-09-20,Bristol,44 Clifton Rd,TV,8,1480.857545848947,Male,48,Cash
+CSV_00069,2022-12-10,Manchester,5 Arndale Centre,Headphones,5,751.0603304388214,Male,21,Credit Card
+CSV_00070,2022-09-02,Birmingham,7 Broad St,Smartphone,QTY_ERR,108.07645201782191,Female,54,Credit Card
+CSV_00071,2023-12-09,Bristol,44 Clifton Rd,Tablet,3,1222.7317755863799,Male,46,Cash
+CSV_00072,2022-10-05,Edinburgh,19 Princes St,Smartphone,1,1468.174387862027,Male,66,Cash
+CSV_00073,2022-12-09,Bristol,6 Cabot Circus,Laptop,6,469.8970353881507,Female,49,Cash
+CSV_00074,2023-01-18,Manchester,31 Deansgate,Smartphone,1,276.05954368612015,Male,56,Debit Card
+CSV_00075,2022-04-21,Edinburgh,19 Princes St,TV,8,682.2365308679222,Male,34,Debit Card
+CSV_00076,2023-10-26,Manchester,31 Deansgate,Tablet,8,638.3128190197002,Male,38,Cash
+CSV_00077,2022-03-05,Bristol,6 Cabot Circus,TV,4,1355.1273774995873,Male,62,Debit Card
+CSV_00078,2023-04-21,Bristol,6 Cabot Circus,Tablet,6,1170.7370600790487,Female,58,Credit Card
+CSV_00079,2022-05-27,Edinburgh,19 Princes St,Laptop,6,1469.5798050602962,Female,69,Credit Card
+CSV_00080,2022-08-04,Edinburgh,3 Royal Mile,Laptop,6,518.4648109168446,Male,68,Credit Card
+CSV_00081,2022-03-23,Birmingham,7 Broad St,TV,5,1224.0302753700848,Male,64,Debit Card
+CSV_00082,2022-12-03,Birmingham,10 Bullring,Headphones,9,377.4958597790027,Female,36,Debit Card
+CSV_00083,2023-05-09,Birmingham,10 Bullring,Smartphone,5,1382.2121707681388,Female,67,Credit Card
+CSV_00084,2022-11-16,Birmingham,7 Broad St,Headphones,3,931.1524433936538,Female,19,Cash
+CSV_00085,2022-09-21,London,8 Canary Wharf,Smartphone,3,1225.5508791185873,Male,47,Debit Card
+CSV_00086,2022-01-01,London,22 Kings Road,Smartphone,4,128.56045968134174,Female,25,Cash
+CSV_00087,2022-07-13,London,22 Kings Road,Tablet,1,41.7675423514865,Male,51,Credit Card
+CSV_00088,2022-07-07,Birmingham,10 Bullring,Tablet,3,1416.3008415431532,Female,62,Cash
+CSV_00089,2023-10-19,Birmingham,10 Bullring,Smartphone,6,1247.3190998377268,Female,33,Credit Card
+CSV_00090,2022-07-03,Manchester,5 Arndale Centre,Tablet,2,237.7799538658179,Female,56,Debit Card
+CSV_00091,2022-11-17,Bristol,6 Cabot Circus,Smartphone,7,924.7616674813503,Male,30,Cash
+CSV_00092,2023-12-27,Bristol,6 Cabot Circus,Smartphone,3,1321.854528424638,Male,49,Credit Card
+CSV_00093,2023-07-18,Manchester,31 Deansgate,Laptop,4,992.1875539574439,Female,67,Credit Card
+CSV_00094,2022-01-30,Bristol,6 Cabot Circus,Tablet,8,91.92590883822388,Male,40,Credit Card
+CSV_00095,2023-10-01,Manchester,5 Arndale Centre,Tablet,2,334.47527585798775,Male,32,Cash
+CSV_00096,2022-10-21,Manchester,5 Arndale Centre,TV,2,0.30339459498537735,Female,25,Cash
+CSV_00097,2023-10-30,Edinburgh,3 Royal Mile,Headphones,9,1222.7434558896293,Male,36,Cash
+CSV_00098,2022-05-21,Manchester,5 Arndale Centre,Smartphone,4,1355.9090301670271,Female,29,Debit Card
+CSV_00099,2023-12-30,London,22 Kings Road,Headphones,7,-93.01876855950546,Male,38,Cash
+CSV_00100,2023-06-07,Bristol,6 Cabot Circus,Smartphone,5,981.7731702630579,Male,47,Cash
+CSV_00101,2022-10-20,Edinburgh,19 Princes St,Headphones,3,67.69290399611538,Female,65,Debit Card
+CSV_00102,2023-10-20,London,8 Canary Wharf,Tablet,3,1133.2489892222077,Male,24,Cash
+CSV_00103,2022-01-31,Manchester,31 Deansgate,Headphones,5,239.1904875178529,Male,55,Debit Card
+CSV_00104,2022-06-11,Edinburgh,3 Royal Mile,TV,7,118.56144584187618,Male,53,Credit Card
+CSV_00105,2022-05-29,Edinburgh,19 Princes St,Smartphone,6,1041.1310132521883,Female,18,Cash
+CSV_00106,2022-02-18,Birmingham,7 Broad St,Tablet,3,1151.2245358927476,Male,61,Debit Card
+CSV_00107,2023-02-02,Manchester,31 Deansgate,Headphones,5,-49.72508558196331,Male,64,Credit Card
+CSV_00108,2023-06-25,Edinburgh,3 Royal Mile,TV,6,1304.2352314412503,Female,43,Credit Card
+CSV_00109,2023-11-18,Edinburgh,3 Royal Mile,TV,7,734.0736762466223,Female,29,Debit Card
+CSV_00110,2022-05-14,Manchester,5 Arndale Centre,Headphones,9,-71.91621861339374,Male,42,Cash
+CSV_00111,2023-06-12,Edinburgh,19 Princes St,Laptop,9,379.68084410437746,Female,30,Debit Card
+CSV_00112,2022-08-13,Birmingham,10 Bullring,Tablet,9,1148.6017977135687,Female,62,Credit Card
+CSV_00113,2023-05-04,Edinburgh,3 Royal Mile,Smartphone,8,294.5658159648394,Female,30,Debit Card
+CSV_00114,2023-01-28,Edinburgh,3 Royal Mile,Tablet,4,1156.3032690374534,Female,37,Credit Card
+CSV_00115,2023-07-25,Edinburgh,19 Princes St,Smartphone,6,213.33293461483203,Female,43,Cash
+CSV_00116,2023-11-24,Birmingham,7 Broad St,Laptop,3,917.5275314619656,Male,48,Debit Card
+CSV_00117,2022-04-12,London,8 Canary Wharf,Smartphone,1,651.9812290526986,Male,48,Cash
+CSV_00118,2023-08-19,Manchester,31 Deansgate,Laptop,1,268.4014731368235,Female,50,Credit Card
+CSV_00119,2023-01-25,Manchester,31 Deansgate,Smartphone,5,1385.8564592238126,Female,35,Credit Card
+CSV_00120,2022-04-03,Bristol,44 Clifton Rd,Laptop,3,234.69674465268452,Male,61,Cash
+CSV_00121,2023-10-30,Birmingham,7 Broad St,TV,2,1437.0031608211195,Female,21,Debit Card
+CSV_00122,2022-12-23,Birmingham,10 Bullring,Tablet,9,1371.0198473162764,Male,55,Credit Card
+CSV_00123,2023-07-25,Manchester,5 Arndale Centre,Laptop,6,1409.9225485123534,Male,60,Cash
+CSV_00124,2022-12-28,Manchester,31 Deansgate,Laptop,7,1136.9424667159458,Female,64,Credit Card
+CSV_00125,2023-08-19,Birmingham,7 Broad St,TV,7,1121.7265101865162,Male,39,Cash
+CSV_00126,2023-05-27,Manchester,31 Deansgate,Headphones,4,265.882847365774,Male,38,Credit Card
+CSV_00127,2023-08-26,Manchester,31 Deansgate,Tablet,7,585.9232335782938,Male,46,Debit Card
+CSV_00128,2022-09-04,Bristol,6 Cabot Circus,Tablet,4,1427.755188861549,Male,49,Cash
+CSV_00129,2023-09-21,London,8 Canary Wharf,Headphones,3,1369.482291432654,Male,56,Debit Card
+CSV_00130,2023-11-24,London,22 Kings Road,Laptop,2,564.9662334517368,Male,67,Cash
+CSV_00131,2022-09-23,Manchester,5 Arndale Centre,Laptop,4,253.36445274081427,Male,22,Credit Card
+CSV_00132,2023-08-03,London,14 Oxford St,TV,6,1050.6558351113104,Female,68,Cash
+CSV_00133,2023-12-01,Edinburgh,3 Royal Mile,Smartphone,3,1330.5508840532011,Male,43,Cash
+CSV_00134,2023-02-03,Edinburgh,19 Princes St,Headphones,7,227.48817449165432,Male,25,Cash
+CSV_00135,2022-09-28,Edinburgh,3 Royal Mile,Smartphone,9,711.0727007389354,Male,64,Debit Card
+CSV_00136,2023-06-20,Edinburgh,19 Princes St,Headphones,2,1219.6605700444588,Female,66,Debit Card
+CSV_00137,2022-09-11,Edinburgh,3 Royal Mile,Headphones,7,1124.8748008253774,Male,23,Cash
+CSV_00138,2022-03-26,Manchester,5 Arndale Centre,TV,8,599.9710825731356,Female,68,Credit Card
+CSV_00139,2023-02-24,Edinburgh,3 Royal Mile,Tablet,6,565.510247330968,Male,40,Credit Card
+CSV_00140,2022-07-25,Bristol,6 Cabot Circus,Laptop,9,493.50561305242434,Male,64,Credit Card
+CSV_00141,2022-09-29,Bristol,6 Cabot Circus,Tablet,6,563.1515448629493,Female,27,Debit Card
+CSV_00142,2022-01-10,London,8 Canary Wharf,Laptop,1,324.5218200887472,Female,65,Debit Card
+CSV_00143,2022-07-10,Birmingham,10 Bullring,TV,5,175.34276687241504,Male,58,Debit Card
+CSV_00144,2023-02-11,Birmingham,7 Broad St,Laptop,6,1066.3696986493062,Female,34,Credit Card
+CSV_00145,2022-09-19,London,14 Oxford St,Smartphone,9,1270.4595579966829,Male,66,Debit Card
+CSV_00146,2022-04-10,London,8 Canary Wharf,Headphones,1,-74.30101603039017,Male,69,Debit Card
+CSV_00147,2023-12-29,London,22 Kings Road,Laptop,2,701.7406084195153,Female,50,Cash
+CSV_00148,2022-12-02,Bristol,44 Clifton Rd,Smartphone,1,89.58777402944094,Female,52,Debit Card
+CSV_00149,2023-03-28,Birmingham,7 Broad St,Tablet,9,364.072851139899,Female,39,Debit Card
+CSV_00150,2023-01-10,Bristol,6 Cabot Circus,TV,8,1261.088416967754,Male,36,Debit Card
+CSV_00151,2022-04-23,Edinburgh,19 Princes St,Laptop,8,360.2123664698851,Male,22,Debit Card
+CSV_00152,2023-07-23,London,8 Canary Wharf,Tablet,6,868.8076265854024,Female,50,Credit Card
+CSV_00153,2023-03-26,London,8 Canary Wharf,Laptop,3,498.2736752205018,Female,50,Cash
+CSV_00154,2023-02-08,Birmingham,10 Bullring,Tablet,6,420.40624947928313,Male,27,Cash
+CSV_00155,2023-07-24,Manchester,5 Arndale Centre,TV,1,1466.3320112657666,Male,22,Credit Card
+CSV_00156,2023-11-20,Edinburgh,19 Princes St,Laptop,9,18.4675486597568,Male,27,Credit Card
+CSV_00157,2023-08-09,Birmingham,7 Broad St,TV,2,1449.6597307198276,Male,56,Debit Card
+CSV_00158,2022-04-18,Edinburgh,3 Royal Mile,Headphones,9,897.8380452644258,Male,19,Credit Card
+CSV_00159,2023-12-20,Manchester,5 Arndale Centre,Headphones,6,981.642060884076,Male,49,Credit Card
+CSV_00160,2022-09-15,Birmingham,10 Bullring,TV,4,178.5306804982868,Male,43,Cash
+CSV_00161,2022-09-05,Bristol,44 Clifton Rd,Laptop,6,900.3276312487076,Female,42,Cash
+CSV_00162,2022-01-07,London,14 Oxford St,Tablet,1,767.1841198236255,Male,18,Credit Card
+CSV_00163,2023-10-19,London,8 Canary Wharf,Tablet,6,-86.68809243649278,Female,67,Debit Card
+CSV_00164,2023-01-02,Birmingham,10 Bullring,Tablet,5,1207.603698186914,Male,26,Debit Card
+CSV_00165,2022-02-12,Birmingham,10 Bullring,Laptop,8,973.080840611721,Female,37,Cash
+CSV_00166,2023-03-12,Bristol,6 Cabot Circus,TV,7,-52.79351176767051,Male,63,Cash
+CSV_00167,2022-11-10,Manchester,5 Arndale Centre,Smartphone,8,976.5946697569277,Female,47,Debit Card
+CSV_00168,2022-06-13,Manchester,5 Arndale Centre,Laptop,6,353.287619879889,Female,63,Debit Card
+CSV_00169,2023-11-22,London,8 Canary Wharf,Laptop,7,493.7807014882045,Male,23,Debit Card
+CSV_00170,2023-10-11,London,8 Canary Wharf,TV,1,1159.8192428037325,Male,19,Cash
+CSV_00171,2023-02-24,Birmingham,7 Broad St,Laptop,6,938.9157193230108,Male,32,Credit Card
+CSV_00172,2022-08-02,Birmingham,7 Broad St,Laptop,9,552.2125727674493,Male,41,Debit Card
+CSV_00173,2023-01-20,Birmingham,7 Broad St,TV,6,155.18762006617325,Female,46,Cash
+CSV_00174,2023-09-13,Manchester,5 Arndale Centre,TV,5,996.2148957991747,Male,21,Cash
+CSV_00175,2023-10-27,Edinburgh,3 Royal Mile,TV,8,1088.0493325446744,Female,69,Cash
+CSV_00176,2022-06-26,Bristol,44 Clifton Rd,Headphones,4,334.3980066909886,Female,50,Cash
+CSV_00177,2022-04-19,Bristol,6 Cabot Circus,Headphones,9,458.22412006691775,Male,22,Credit Card
+CSV_00178,2023-02-18,Edinburgh,3 Royal Mile,TV,7,-78.79834639374312,Male,46,Debit Card
+CSV_00179,2022-02-14,Bristol,6 Cabot Circus,Headphones,4,1085.001838230993,Male,19,Cash
+CSV_00180,2023-02-18,Manchester,5 Arndale Centre,Tablet,6,562.7214809149285,Female,59,Debit Card
+CSV_00181,2023-12-14,Manchester,31 Deansgate,Laptop,3,872.4042929530441,Female,56,Debit Card
+CSV_00182,2023-05-24,Edinburgh,3 Royal Mile,Smartphone,8,565.240165637315,Female,50,Debit Card
+CSV_00183,2023-03-25,Manchester,5 Arndale Centre,Smartphone,8,700.1804033226032,Male,30,Credit Card
+CSV_00184,2022-11-13,Manchester,5 Arndale Centre,TV,1,602.5529044013256,Female,43,Cash
+CSV_00185,2022-11-10,Bristol,6 Cabot Circus,Headphones,1,1422.3072459610896,Male,66,Credit Card
+CSV_00186,2023-01-22,Birmingham,10 Bullring,TV,9,1316.9916227868373,Male,49,Credit Card
+CSV_00187,2023-09-24,London,14 Oxford St,Tablet,6,644.088397281031,Female,33,Cash
+CSV_00188,2022-07-18,Edinburgh,19 Princes St,Smartphone,3,716.898872654941,Male,19,Cash
+CSV_00189,2022-02-26,Birmingham,7 Broad St,Headphones,5,-75.18667099745251,Female,65,Credit Card
+CSV_00190,2022-04-26,London,14 Oxford St,Tablet,8,1470.7317480338265,Female,19,Cash
+CSV_00191,2023-11-25,Edinburgh,19 Princes St,Headphones,3,496.0532380152813,Male,21,Debit Card
+CSV_00192,2023-07-15,Edinburgh,3 Royal Mile,Tablet,2,-91.49843893064649,Female,51,Cash
+CSV_00193,2022-11-10,Edinburgh,3 Royal Mile,TV,8,733.7171048134205,Female,56,Credit Card
+CSV_00194,2023-12-05,London,14 Oxford St,Tablet,3,518.5922762141347,Female,26,Debit Card
+CSV_00195,2023-07-30,Bristol,44 Clifton Rd,Tablet,1,1322.6046783040158,Male,39,Credit Card
+CSV_00196,2023-09-08,Edinburgh,3 Royal Mile,Laptop,6,196.59644653201838,Male,19,Credit Card
+CSV_00197,2022-06-27,Manchester,31 Deansgate,Tablet,1,610.1747014740818,Male,35,Credit Card
+CSV_00198,2022-08-10,London,14 Oxford St,TV,3,419.2188802805473,Male,49,Cash
+CSV_00199,2023-08-09,Bristol,6 Cabot Circus,Laptop,4,1142.8647734515635,Male,21,Debit Card
+CSV_00200,2022-06-10,Manchester,31 Deansgate,Tablet,5,247.56941832481732,Male,39,Credit Card
+CSV_00201,2022-04-30,Bristol,44 Clifton Rd,Headphones,3,966.9558260890528,Female,42,Credit Card
+CSV_00202,2022-08-18,Bristol,44 Clifton Rd,Smartphone,7,1251.7941564083665,Male,50,Credit Card
+CSV_00203,2022-04-01,Birmingham,7 Broad St,Headphones,4,978.8141472103985,Male,62,Debit Card
+CSV_00204,2023-04-04,Bristol,6 Cabot Circus,Smartphone,1,1258.6864088027266,Female,28,Credit Card
+CSV_00205,2022-04-24,Bristol,6 Cabot Circus,Tablet,,1119.6841992015359,Female,32,Debit Card
+CSV_00206,2022-05-05,Birmingham,7 Broad St,Laptop,3,524.9497721308514,Female,46,Debit Card
+CSV_00207,2023-10-27,Birmingham,7 Broad St,Smartphone,2,811.1751746756062,Male,41,Debit Card
+CSV_00208,2023-07-17,Edinburgh,3 Royal Mile,Laptop,5,1469.7886525886972,Female,66,Credit Card
+CSV_00209,2023-11-25,London,8 Canary Wharf,Tablet,2,76.10125472178436,Male,38,Cash
+CSV_00210,2023-04-03,Birmingham,7 Broad St,TV,9,149.93050989859515,Female,24,Cash
+CSV_00211,2023-10-16,Manchester,31 Deansgate,Tablet,1,-69.36821120506131,Female,50,Debit Card
+CSV_00212,2022-08-10,Birmingham,7 Broad St,Smartphone,8,757.4961261633891,Female,43,Credit Card
+CSV_00213,2023-03-14,Bristol,44 Clifton Rd,Headphones,2,1084.9035572152159,Female,57,Debit Card
+CSV_00214,2023-12-22,Bristol,44 Clifton Rd,Tablet,8,886.1031875726342,Male,33,Credit Card
+CSV_00215,2022-06-30,Bristol,6 Cabot Circus,Smartphone,8,358.4312782833967,Male,26,Debit Card
+CSV_00216,2022-08-11,Edinburgh,3 Royal Mile,Smartphone,5,890.3865035177411,Male,48,Cash
+CSV_00217,2022-09-25,Edinburgh,3 Royal Mile,Tablet,7,970.8937746590068,Female,47,Cash
+CSV_00218,2022-12-30,Birmingham,7 Broad St,Smartphone,2,266.98524326027575,Female,67,Credit Card
+CSV_00219,2023-09-30,Edinburgh,3 Royal Mile,Laptop,5,1448.4183444312991,Female,61,Debit Card
+CSV_00220,2022-02-08,Bristol,44 Clifton Rd,Smartphone,8,468.5115975582203,Male,30,Cash
+CSV_00221,2023-01-18,Edinburgh,19 Princes St,Laptop,2,147.88049782950824,Male,39,Credit Card
+CSV_00222,2022-09-23,Edinburgh,19 Princes St,Smartphone,5,385.7983010301444,Female,52,Credit Card
+CSV_00223,2023-05-05,London,14 Oxford St,TV,7,1044.298327648386,Male,51,Cash
+CSV_00224,2023-02-03,London,8 Canary Wharf,Headphones,2,402.2007947559528,Male,56,Cash
+CSV_00225,2022-03-23,London,14 Oxford St,TV,8,1086.6263229376675,Male,29,Credit Card
+CSV_00226,2022-02-17,Edinburgh,19 Princes St,Smartphone,7,97.17212114611976,Male,21,Debit Card
+CSV_00227,2023-01-25,Bristol,6 Cabot Circus,TV,1,1077.983696214133,Female,43,Credit Card
+CSV_00228,2023-11-03,Edinburgh,3 Royal Mile,Tablet,7,125.95766939703913,Female,45,Cash
+CSV_00229,2023-12-21,Edinburgh,19 Princes St,Smartphone,3,866.1615720644446,Female,25,Debit Card
+CSV_00230,2022-03-17,Birmingham,10 Bullring,TV,3,1067.142031730662,Male,22,Credit Card
+CSV_00231,2023-12-26,London,8 Canary Wharf,Tablet,9,735.1248055657022,Male,39,Cash
+CSV_00232,2023-05-15,Manchester,5 Arndale Centre,Headphones,2,271.2891835218496,Female,50,Cash
+CSV_00233,2022-04-19,London,22 Kings Road,Headphones,8,366.33746159007023,Female,43,Debit Card
+CSV_00234,2023-12-02,Bristol,44 Clifton Rd,Smartphone,QTY_ERR,884.4058452518624,Female,35,Debit Card
+CSV_00235,2022-04-04,Bristol,44 Clifton Rd,TV,2,173.13338129996828,Male,47,Cash
+CSV_00236,2022-06-29,Birmingham,7 Broad St,TV,4,1137.6843869838194,Male,40,Credit Card
+CSV_00237,2023-01-02,London,14 Oxford St,TV,4,1173.6118438836534,Male,51,Cash
+CSV_00238,2022-03-13,London,22 Kings Road,Tablet,9,177.5936805680352,Male,60,Credit Card
+CSV_00239,2022-09-30,Birmingham,10 Bullring,Smartphone,7,279.09331985063784,Male,38,Cash
+CSV_00240,2022-08-21,Bristol,6 Cabot Circus,Laptop,3,275.0809600184235,Male,41,Cash
+CSV_00241,2023-10-30,Birmingham,10 Bullring,Headphones,2,878.3417779610573,Male,55,Credit Card
+CSV_00242,2022-08-06,Birmingham,10 Bullring,Headphones,4,350.58566736901076,Female,30,Credit Card
+CSV_00243,2023-05-09,London,22 Kings Road,TV,4,399.00709722196035,Male,63,Debit Card
+CSV_00244,2023-09-01,London,22 Kings Road,Tablet,2,1475.7531903473505,Female,33,Credit Card
+CSV_00245,2022-07-03,Edinburgh,19 Princes St,Tablet,9,336.71999157038056,Male,31,Cash
+CSV_00246,2023-05-25,Manchester,31 Deansgate,TV,3,959.0618122192184,Female,37,Credit Card
+CSV_00247,2022-10-10,Birmingham,7 Broad St,Smartphone,8,1154.729878984427,Male,29,Cash
+CSV_00248,2023-03-10,Edinburgh,19 Princes St,Headphones,2,1111.9431127211483,Female,40,Debit Card
+CSV_00249,2023-01-13,London,14 Oxford St,TV,2,587.9321916477147,Male,69,Credit Card

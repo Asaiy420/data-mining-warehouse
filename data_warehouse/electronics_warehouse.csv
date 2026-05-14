@@ -1,0 +1,471 @@
+transaction_id,date,city,store_address,product,quantity,unit_price,gender,age,payment_method,source,total_sales,year,month,month_name,season,age_group,price_tier,revenue_band
+JSON_00000,2023-12-02,Bristol,6 Cabot Circus,Tablet,3,414.0,Male,28,Debit Card,JSON,1242.0,2023,12,December,Q4,26-35,Mid-Range,Medium
+JSON_00001,2023-10-24,Bristol,19 Princes St,Headphones,8,233.0,Female,47,Credit Card,JSON,1864.0,2023,10,October,Q4,36-50,Budget,Medium
+JSON_00002,2022-11-10,,3 Royal Mile,Laptop,9,920.0,Male,44,Debit Card,JSON,8280.0,2022,11,November,Q4,36-50,Premium,High
+JSON_00003,2022-07-09,,3 Royal Mile,Laptop,3,1087.0,Female,69,Cash,JSON,3261.0,2022,7,July,Q3,50+,Luxury,Medium
+JSON_00004,2022-06-16,Manchester,44 Clifton Rd,Smartphone,9,700.0,Female,31,Credit Card,JSON,6300.0,2022,6,June,Q2,26-35,Mid-Range,High
+JSON_00005,2022-12-06,Edinburgh,22 Kings Road,Laptop,7,989.0,Female,25,Debit Card,JSON,6923.0,2022,12,December,Q4,18-25,Premium,High
+JSON_00006,2023-01-23,Manchester,8 Canary Wharf,Smartphone,6,813.0,Female,59,Credit Card,JSON,4878.0,2023,1,January,Q1,50+,Premium,Medium
+JSON_00007,2022-07-21,,31 Deansgate,Headphones,8,347.0,Female,40,Cash,JSON,2776.0,2022,7,July,Q3,36-50,Mid-Range,Medium
+JSON_00008,2022-08-05,Edinburgh,44 Clifton Rd,Headphones,9,211.0,Male,32,Cash,JSON,1899.0,2022,8,August,Q3,26-35,Budget,Medium
+JSON_00009,2022-05-09,Edinburgh,22 Kings Road,Tv,3,1220.0,Male,25,Debit Card,JSON,3660.0,2022,5,May,Q2,18-25,Luxury,Medium
+JSON_00010,2022-08-19,Manchester,14 Oxford St,Smartphone,7,772.0,Male,25,Credit Card,JSON,5404.0,2022,8,August,Q3,18-25,Premium,High
+JSON_00011,2023-12-27,Birmingham,6 Cabot Circus,Tv,1,1248.0,Male,54,Debit Card,JSON,1248.0,2023,12,December,Q4,50+,Luxury,Medium
+JSON_00012,2023-02-02,Unknown,22 Kings Road,Smartphone,9,654.0,Male,32,Credit Card,JSON,5886.0,2023,2,February,Q1,26-35,Mid-Range,High
+JSON_00013,2022-08-29,Edinburgh,3 Royal Mile,Laptop,4,1104.0,Female,54,Debit Card,JSON,4416.0,2022,8,August,Q3,50+,Luxury,Medium
+JSON_00014,2022-06-09,Unknown,10 Bullring,Headphones,3,158.0,Female,45,Credit Card,JSON,474.0,2022,6,June,Q2,36-50,Budget,Low
+JSON_00015,2023-10-08,Edinburgh,44 Clifton Rd,Laptop,4,961.0,Female,28,Credit Card,JSON,3844.0,2023,10,October,Q4,26-35,Premium,Medium
+JSON_00016,2023-01-20,London,22 Kings Road,Tablet,9,630.0,Female,30,Cash,JSON,5670.0,2023,1,January,Q1,26-35,Mid-Range,High
+JSON_00017,2022-08-13,Birmingham,7 Broad St,Smartphone,8,786.0,Male,49,Cash,JSON,6288.0,2022,8,August,Q3,36-50,Premium,High
+JSON_00018,2023-07-18,Edinburgh,8 Canary Wharf,Tablet,7,461.0,Female,20,Cash,JSON,3227.0,2023,7,July,Q3,18-25,Mid-Range,Medium
+JSON_00020,2023-11-15,Manchester,7 Broad St,Tv,6,1275.0,Female,21,Debit Card,JSON,7650.0,2023,11,November,Q4,18-25,Luxury,High
+JSON_00021,2022-10-07,Bristol,7 Broad St,Smartphone,2,794.0,Female,39,Debit Card,JSON,1588.0,2022,10,October,Q4,36-50,Premium,Medium
+JSON_00022,2023-04-09,Bristol,22 Kings Road,Tv,4,1273.0,Female,53,Debit Card,JSON,5092.0,2023,4,April,Q2,50+,Luxury,High
+JSON_00023,2023-12-12,Edinburgh,10 Bullring,Laptop,1,1046.0,Female,56,Credit Card,JSON,1046.0,2023,12,December,Q4,50+,Luxury,Medium
+JSON_00024,2022-05-31,Unknown,7 Broad St,Tv,3,1369.0,Male,33,Credit Card,JSON,4107.0,2022,5,May,Q2,26-35,Luxury,Medium
+JSON_00025,2022-10-31,,19 Princes St,Tv,5,1209.0,Male,49,Debit Card,JSON,6045.0,2022,10,October,Q4,36-50,Luxury,High
+JSON_00026,2022-07-27,Birmingham,8 Canary Wharf,Tv,8,1248.0,Male,41,Debit Card,JSON,9984.0,2022,7,July,Q3,36-50,Luxury,High
+JSON_00027,2022-09-11,Birmingham,19 Princes St,Tv,9,1315.0,Male,42,Cash,JSON,11835.0,2022,9,September,Q3,36-50,Luxury,Very High
+JSON_00028,2023-12-21,Bristol,5 Arndale Centre,Laptop,4,1093.0,Male,21,Cash,JSON,4372.0,2023,12,December,Q4,18-25,Luxury,Medium
+JSON_00029,2022-05-15,Birmingham,3 Royal Mile,Headphones,1,377.0,Female,29,Debit Card,JSON,377.0,2022,5,May,Q2,26-35,Mid-Range,Low
+JSON_00030,2022-10-10,Birmingham,44 Clifton Rd,Smartphone,5,700.0,Female,50,Debit Card,JSON,3500.0,2022,10,October,Q4,36-50,Mid-Range,Medium
+JSON_00031,2023-05-31,Birmingham,44 Clifton Rd,Tv,1,1210.0,Female,34,Credit Card,JSON,1210.0,2023,5,May,Q2,26-35,Luxury,Medium
+JSON_00032,2022-02-06,Bristol,6 Cabot Circus,Headphones,5,135.0,Male,52,Cash,JSON,675.0,2022,2,February,Q1,50+,Budget,Low
+JSON_00033,2022-06-10,Birmingham,44 Clifton Rd,Tablet,2,612.0,Male,59,Debit Card,JSON,1224.0,2022,6,June,Q2,50+,Mid-Range,Medium
+JSON_00034,2023-09-18,Unknown,7 Broad St,Laptop,7,1003.0,Female,44,Credit Card,JSON,7021.0,2023,9,September,Q3,36-50,Luxury,High
+JSON_00035,2023-01-28,Birmingham,31 Deansgate,Laptop,7,916.0,Male,59,Debit Card,JSON,6412.0,2023,1,January,Q1,50+,Premium,High
+JSON_00036,2023-06-09,Edinburgh,7 Broad St,Laptop,7,949.0,Male,53,Cash,JSON,6643.0,2023,6,June,Q2,50+,Premium,High
+JSON_00037,2023-02-04,,22 Kings Road,Tablet,7,407.0,Male,45,Credit Card,JSON,2849.0,2023,2,February,Q1,36-50,Mid-Range,Medium
+JSON_00038,2022-07-09,Bristol,7 Broad St,Laptop,6,1052.0,Male,69,Credit Card,JSON,6312.0,2022,7,July,Q3,50+,Luxury,High
+JSON_00039,2022-02-22,Edinburgh,19 Princes St,Smartphone,5,750.0,Male,21,Credit Card,JSON,3750.0,2022,2,February,Q1,18-25,Premium,Medium
+JSON_00040,2023-10-18,Bristol,19 Princes St,Headphones,3,223.0,Male,36,Credit Card,JSON,669.0,2023,10,October,Q4,36-50,Budget,Low
+JSON_00041,2022-05-07,London,44 Clifton Rd,Laptop,5,1117.0,Male,18,Debit Card,JSON,5585.0,2022,5,May,Q2,18-25,Luxury,High
+JSON_00042,2022-09-29,Bristol,22 Kings Road,Laptop,5,1131.0,Female,46,Debit Card,JSON,5655.0,2022,9,September,Q3,36-50,Luxury,High
+JSON_00043,2022-03-27,London,3 Royal Mile,Smartphone,5,803.0,Male,66,Credit Card,JSON,4015.0,2022,3,March,Q1,50+,Premium,Medium
+JSON_00045,2022-06-29,Unknown,31 Deansgate,Laptop,3,1145.0,Female,49,Cash,JSON,3435.0,2022,6,June,Q2,36-50,Luxury,Medium
+JSON_00046,2022-12-02,Unknown,44 Clifton Rd,Headphones,1,133.0,Female,49,Debit Card,JSON,133.0,2022,12,December,Q4,36-50,Budget,Low
+JSON_00047,2023-06-29,London,3 Royal Mile,Tablet,3,577.0,Male,54,Debit Card,JSON,1731.0,2023,6,June,Q2,50+,Mid-Range,Medium
+JSON_00048,2023-07-10,Bristol,14 Oxford St,Tv,2,1317.0,Male,68,Credit Card,JSON,2634.0,2023,7,July,Q3,50+,Luxury,Medium
+JSON_00049,2023-08-25,,8 Canary Wharf,Smartphone,3,739.0,Male,24,Credit Card,JSON,2217.0,2023,8,August,Q3,18-25,Premium,Medium
+JSON_00050,2023-01-11,Edinburgh,5 Arndale Centre,Headphones,5,366.0,Male,53,Credit Card,JSON,1830.0,2023,1,January,Q1,50+,Mid-Range,Medium
+JSON_00051,2023-11-20,Birmingham,8 Canary Wharf,Headphones,1,281.0,Male,49,Debit Card,JSON,281.0,2023,11,November,Q4,36-50,Budget,Low
+JSON_00052,2022-10-06,London,3 Royal Mile,Headphones,9,242.0,Female,34,Cash,JSON,2178.0,2022,10,October,Q4,26-35,Budget,Medium
+JSON_00053,2022-01-19,London,14 Oxford St,Tablet,9,485.0,Male,29,Cash,JSON,4365.0,2022,1,January,Q1,26-35,Mid-Range,Medium
+JSON_00054,2022-05-24,Bristol,3 Royal Mile,Tablet,3,482.0,Female,42,Debit Card,JSON,1446.0,2022,5,May,Q2,36-50,Mid-Range,Medium
+JSON_00055,2023-07-23,Unknown,3 Royal Mile,Headphones,5,182.0,Female,56,Credit Card,JSON,910.0,2023,7,July,Q3,50+,Budget,Low
+JSON_00056,2022-08-23,Birmingham,44 Clifton Rd,Laptop,9,1062.0,Female,61,Cash,JSON,9558.0,2022,8,August,Q3,50+,Luxury,High
+JSON_00057,2023-09-26,Manchester,6 Cabot Circus,Headphones,5,297.0,Female,36,Cash,JSON,1485.0,2023,9,September,Q3,36-50,Budget,Medium
+JSON_00058,2022-08-05,Bristol,19 Princes St,Tv,4,1294.0,Female,48,Debit Card,JSON,5176.0,2022,8,August,Q3,36-50,Luxury,High
+JSON_00059,2023-12-15,Manchester,3 Royal Mile,Headphones,7,311.0,Female,20,Cash,JSON,2177.0,2023,12,December,Q4,18-25,Mid-Range,Medium
+JSON_00060,2023-10-22,Edinburgh,31 Deansgate,Headphones,9,349.0,Male,18,Debit Card,JSON,3141.0,2023,10,October,Q4,18-25,Mid-Range,Medium
+JSON_00061,2023-05-23,London,3 Royal Mile,Headphones,8,319.0,Male,55,Cash,JSON,2552.0,2023,5,May,Q2,50+,Mid-Range,Medium
+JSON_00062,2022-05-29,,3 Royal Mile,Laptop,5,1072.0,Female,52,Debit Card,JSON,5360.0,2022,5,May,Q2,50+,Luxury,High
+JSON_00063,2022-11-01,,22 Kings Road,Tablet,1,545.0,Male,20,Debit Card,JSON,545.0,2022,11,November,Q4,18-25,Mid-Range,Low
+JSON_00064,2022-12-24,Edinburgh,7 Broad St,Tv,5,1161.0,Female,45,Credit Card,JSON,5805.0,2022,12,December,Q4,36-50,Luxury,High
+JSON_00065,2022-02-10,Edinburgh,19 Princes St,Laptop,6,1077.0,Male,34,Cash,JSON,6462.0,2022,2,February,Q1,26-35,Luxury,High
+JSON_00066,2023-07-12,Birmingham,6 Cabot Circus,Tv,6,1361.0,Female,68,Cash,JSON,8166.0,2023,7,July,Q3,50+,Luxury,High
+JSON_00067,2022-08-30,Birmingham,5 Arndale Centre,Tv,5,1159.0,Male,50,Credit Card,JSON,5795.0,2022,8,August,Q3,36-50,Luxury,High
+JSON_00068,2022-10-09,Unknown,5 Arndale Centre,Tv,6,1373.0,Male,44,Cash,JSON,8238.0,2022,10,October,Q4,36-50,Luxury,High
+JSON_00070,2023-11-08,Manchester,44 Clifton Rd,Smartphone,3,672.0,Male,38,Credit Card,JSON,2016.0,2023,11,November,Q4,36-50,Mid-Range,Medium
+JSON_00071,2023-03-22,London,14 Oxford St,Tv,8,1200.0,Female,51,Debit Card,JSON,9600.0,2023,3,March,Q1,50+,Luxury,High
+JSON_00072,2022-11-02,Edinburgh,5 Arndale Centre,Laptop,6,1061.0,Female,22,Credit Card,JSON,6366.0,2022,11,November,Q4,18-25,Luxury,High
+JSON_00073,2022-10-30,Unknown,22 Kings Road,Smartphone,5,794.0,Male,31,Credit Card,JSON,3970.0,2022,10,October,Q4,26-35,Premium,Medium
+JSON_00074,2022-11-02,Manchester,7 Broad St,Smartphone,3,752.0,Male,51,Cash,JSON,2256.0,2022,11,November,Q4,50+,Premium,Medium
+JSON_00075,2023-07-17,London,3 Royal Mile,Tv,4,1179.0,Female,34,Credit Card,JSON,4716.0,2023,7,July,Q3,26-35,Luxury,Medium
+JSON_00076,2023-06-30,,3 Royal Mile,Tv,2,1233.0,Male,60,Debit Card,JSON,2466.0,2023,6,June,Q2,50+,Luxury,Medium
+JSON_00077,2022-07-02,Unknown,10 Bullring,Smartphone,6,760.0,Female,25,Cash,JSON,4560.0,2022,7,July,Q3,18-25,Premium,Medium
+JSON_00078,2022-03-02,Manchester,10 Bullring,Smartphone,3,804.0,Male,22,Credit Card,JSON,2412.0,2022,3,March,Q1,18-25,Premium,Medium
+JSON_00080,2022-02-16,London,7 Broad St,Headphones,8,202.0,Female,60,Debit Card,JSON,1616.0,2022,2,February,Q1,50+,Budget,Medium
+JSON_00081,2022-01-08,London,22 Kings Road,Headphones,4,155.0,Male,64,Debit Card,JSON,620.0,2022,1,January,Q1,50+,Budget,Low
+JSON_00082,2023-01-21,Bristol,19 Princes St,Laptop,8,1114.0,Male,24,Debit Card,JSON,8912.0,2023,1,January,Q1,18-25,Luxury,High
+JSON_00083,2022-01-15,London,3 Royal Mile,Smartphone,5,886.0,Female,27,Debit Card,JSON,4430.0,2022,1,January,Q1,26-35,Premium,Medium
+JSON_00084,2022-05-06,Edinburgh,14 Oxford St,Tv,1,1380.0,Male,37,Cash,JSON,1380.0,2022,5,May,Q2,36-50,Luxury,Medium
+JSON_00085,2022-05-26,Unknown,31 Deansgate,Tablet,6,466.0,Female,64,Cash,JSON,2796.0,2022,5,May,Q2,50+,Mid-Range,Medium
+JSON_00086,2023-06-02,Edinburgh,7 Broad St,Tablet,2,441.0,Male,62,Credit Card,JSON,882.0,2023,6,June,Q2,50+,Mid-Range,Low
+JSON_00088,2023-07-02,Unknown,7 Broad St,Smartphone,2,680.0,Female,45,Debit Card,JSON,1360.0,2023,7,July,Q3,36-50,Mid-Range,Medium
+JSON_00089,2023-07-28,London,8 Canary Wharf,Tablet,8,493.0,Female,68,Cash,JSON,3944.0,2023,7,July,Q3,50+,Mid-Range,Medium
+JSON_00090,2023-12-25,London,44 Clifton Rd,Tablet,1,469.0,Female,64,Cash,JSON,469.0,2023,12,December,Q4,50+,Mid-Range,Low
+JSON_00091,2022-09-16,London,44 Clifton Rd,Laptop,2,1025.0,Female,27,Cash,JSON,2050.0,2022,9,September,Q3,26-35,Luxury,Medium
+JSON_00092,2023-10-04,Edinburgh,3 Royal Mile,Laptop,5,1029.0,Male,34,Cash,JSON,5145.0,2023,10,October,Q4,26-35,Luxury,High
+JSON_00093,2023-08-04,,7 Broad St,Smartphone,2,743.0,Female,28,Cash,JSON,1486.0,2023,8,August,Q3,26-35,Premium,Medium
+JSON_00094,2022-10-23,,19 Princes St,Laptop,8,1126.0,Male,58,Cash,JSON,9008.0,2022,10,October,Q4,50+,Luxury,High
+JSON_00095,2023-01-14,,7 Broad St,Tablet,4,612.0,Male,62,Credit Card,JSON,2448.0,2023,1,January,Q1,50+,Mid-Range,Medium
+JSON_00096,2023-09-08,,31 Deansgate,Tv,3,1189.0,Male,55,Cash,JSON,3567.0,2023,9,September,Q3,50+,Luxury,Medium
+JSON_00097,2023-05-18,Manchester,8 Canary Wharf,Tv,5,1294.0,Female,57,Debit Card,JSON,6470.0,2023,5,May,Q2,50+,Luxury,High
+JSON_00098,2023-07-08,Edinburgh,10 Bullring,Smartphone,1,784.0,Female,47,Debit Card,JSON,784.0,2023,7,July,Q3,36-50,Premium,Low
+JSON_00099,2022-04-07,Bristol,3 Royal Mile,Smartphone,7,806.0,Male,21,Credit Card,JSON,5642.0,2022,4,April,Q2,18-25,Premium,High
+JSON_00100,2022-04-28,,5 Arndale Centre,Laptop,4,904.0,Male,41,Debit Card,JSON,3616.0,2022,4,April,Q2,36-50,Premium,Medium
+JSON_00101,2023-11-16,Manchester,6 Cabot Circus,Headphones,3,286.0,Male,53,Credit Card,JSON,858.0,2023,11,November,Q4,50+,Budget,Low
+JSON_00102,2022-09-11,Manchester,7 Broad St,Smartphone,6,718.0,Female,25,Debit Card,JSON,4308.0,2022,9,September,Q3,18-25,Premium,Medium
+JSON_00103,2023-09-08,,7 Broad St,Laptop,9,1039.0,Male,64,Debit Card,JSON,9351.0,2023,9,September,Q3,50+,Luxury,High
+JSON_00104,2022-05-13,Bristol,19 Princes St,Tablet,1,499.0,Female,48,Credit Card,JSON,499.0,2022,5,May,Q2,36-50,Mid-Range,Low
+JSON_00105,2022-10-24,,10 Bullring,Tv,7,1178.0,Male,63,Cash,JSON,8246.0,2022,10,October,Q4,50+,Luxury,High
+JSON_00106,2022-01-01,Unknown,31 Deansgate,Headphones,7,239.0,Male,57,Debit Card,JSON,1673.0,2022,1,January,Q1,50+,Budget,Medium
+JSON_00107,2023-03-12,London,14 Oxford St,Headphones,9,182.0,Male,69,Cash,JSON,1638.0,2023,3,March,Q1,50+,Budget,Medium
+JSON_00108,2022-07-29,Birmingham,7 Broad St,Laptop,1,937.0,Female,60,Debit Card,JSON,937.0,2022,7,July,Q3,50+,Premium,Low
+JSON_00109,2022-01-25,Unknown,7 Broad St,Tablet,6,578.0,Male,41,Cash,JSON,3468.0,2022,1,January,Q1,36-50,Mid-Range,Medium
+JSON_00110,2023-10-28,Edinburgh,44 Clifton Rd,Tv,5,1212.0,Male,24,Cash,JSON,6060.0,2023,10,October,Q4,18-25,Luxury,High
+JSON_00111,2022-12-08,Edinburgh,22 Kings Road,Tablet,8,576.0,Male,24,Cash,JSON,4608.0,2022,12,December,Q4,18-25,Mid-Range,Medium
+JSON_00112,2022-11-14,,10 Bullring,Headphones,1,252.0,Male,46,Credit Card,JSON,252.0,2022,11,November,Q4,36-50,Budget,Low
+JSON_00113,2022-06-24,Manchester,31 Deansgate,Smartphone,6,650.0,Female,66,Credit Card,JSON,3900.0,2022,6,June,Q2,50+,Mid-Range,Medium
+JSON_00114,2022-02-24,Unknown,3 Royal Mile,Smartphone,3,778.0,Female,51,Cash,JSON,2334.0,2022,2,February,Q1,50+,Premium,Medium
+JSON_00115,2022-11-09,Unknown,5 Arndale Centre,Tablet,8,534.0,Male,25,Credit Card,JSON,4272.0,2022,11,November,Q4,18-25,Mid-Range,Medium
+JSON_00116,2023-08-27,Unknown,44 Clifton Rd,Tv,2,1216.0,Male,49,Credit Card,JSON,2432.0,2023,8,August,Q3,36-50,Luxury,Medium
+JSON_00117,2023-04-14,,3 Royal Mile,Smartphone,7,893.0,Female,35,Debit Card,JSON,6251.0,2023,4,April,Q2,26-35,Premium,High
+JSON_00118,2023-09-16,Bristol,22 Kings Road,Laptop,4,1050.0,Male,35,Credit Card,JSON,4200.0,2023,9,September,Q3,26-35,Luxury,Medium
+JSON_00119,2023-01-21,Birmingham,6 Cabot Circus,Tv,7,1297.0,Female,37,Cash,JSON,9079.0,2023,1,January,Q1,36-50,Luxury,High
+JSON_00120,2023-05-15,Manchester,8 Canary Wharf,Headphones,8,355.0,Male,27,Credit Card,JSON,2840.0,2023,5,May,Q2,26-35,Mid-Range,Medium
+JSON_00122,2022-04-19,Manchester,3 Royal Mile,Smartphone,5,803.0,Male,23,Credit Card,JSON,4015.0,2022,4,April,Q2,18-25,Premium,Medium
+JSON_00123,2022-02-03,London,5 Arndale Centre,Headphones,9,229.0,Female,29,Debit Card,JSON,2061.0,2022,2,February,Q1,26-35,Budget,Medium
+JSON_00124,2022-10-14,,5 Arndale Centre,Headphones,8,215.0,Female,29,Cash,JSON,1720.0,2022,10,October,Q4,26-35,Budget,Medium
+JSON_00125,2023-02-05,Manchester,6 Cabot Circus,Tv,2,1348.0,Female,60,Cash,JSON,2696.0,2023,2,February,Q1,50+,Luxury,Medium
+JSON_00126,2022-01-29,Bristol,6 Cabot Circus,Smartphone,8,685.0,Male,53,Cash,JSON,5480.0,2022,1,January,Q1,50+,Mid-Range,High
+JSON_00127,2023-09-15,,7 Broad St,Smartphone,5,703.0,Female,50,Credit Card,JSON,3515.0,2023,9,September,Q3,36-50,Premium,Medium
+JSON_00128,2023-05-06,London,19 Princes St,Tablet,2,610.0,Male,43,Credit Card,JSON,1220.0,2023,5,May,Q2,36-50,Mid-Range,Medium
+JSON_00129,2023-10-03,London,14 Oxford St,Headphones,8,330.0,Female,42,Debit Card,JSON,2640.0,2023,10,October,Q4,36-50,Mid-Range,Medium
+JSON_00130,2022-06-21,Birmingham,7 Broad St,Smartphone,6,891.0,Female,29,Debit Card,JSON,5346.0,2022,6,June,Q2,26-35,Premium,High
+JSON_00131,2022-01-17,Manchester,3 Royal Mile,Headphones,7,316.0,Male,64,Credit Card,JSON,2212.0,2022,1,January,Q1,50+,Mid-Range,Medium
+JSON_00132,2023-01-09,,44 Clifton Rd,Smartphone,9,730.0,Female,42,Debit Card,JSON,6570.0,2023,1,January,Q1,36-50,Premium,High
+JSON_00133,2022-02-16,Manchester,31 Deansgate,Smartphone,7,882.0,Male,40,Credit Card,JSON,6174.0,2022,2,February,Q1,36-50,Premium,High
+JSON_00135,2023-03-19,Manchester,3 Royal Mile,Laptop,1,1066.0,Female,48,Debit Card,JSON,1066.0,2023,3,March,Q1,36-50,Luxury,Medium
+JSON_00136,2022-06-20,Manchester,3 Royal Mile,Tablet,7,444.0,Female,56,Debit Card,JSON,3108.0,2022,6,June,Q2,50+,Mid-Range,Medium
+JSON_00137,2023-02-01,Manchester,3 Royal Mile,Tv,2,1242.0,Male,52,Credit Card,JSON,2484.0,2023,2,February,Q1,50+,Luxury,Medium
+JSON_00138,2022-10-01,Birmingham,10 Bullring,Laptop,7,1146.0,Female,69,Cash,JSON,8022.0,2022,10,October,Q4,50+,Luxury,High
+JSON_00139,2023-11-28,Edinburgh,6 Cabot Circus,Tv,9,1211.0,Female,47,Cash,JSON,10899.0,2023,11,November,Q4,36-50,Luxury,Very High
+JSON_00140,2022-01-03,Bristol,44 Clifton Rd,Tablet,8,464.0,Female,67,Credit Card,JSON,3712.0,2022,1,January,Q1,50+,Mid-Range,Medium
+JSON_00142,2023-01-15,,6 Cabot Circus,Laptop,8,960.0,Male,63,Debit Card,JSON,7680.0,2023,1,January,Q1,50+,Premium,High
+JSON_00143,2023-07-25,Edinburgh,5 Arndale Centre,Headphones,6,282.0,Male,68,Cash,JSON,1692.0,2023,7,July,Q3,50+,Budget,Medium
+JSON_00144,2023-05-21,Birmingham,7 Broad St,Laptop,6,1125.0,Male,22,Credit Card,JSON,6750.0,2023,5,May,Q2,18-25,Luxury,High
+JSON_00145,2023-07-27,Birmingham,8 Canary Wharf,Tv,3,1248.0,Female,35,Credit Card,JSON,3744.0,2023,7,July,Q3,26-35,Luxury,Medium
+JSON_00146,2022-04-30,Bristol,10 Bullring,Tv,9,1309.0,Male,21,Credit Card,JSON,11781.0,2022,4,April,Q2,18-25,Luxury,Very High
+JSON_00147,2022-11-19,Birmingham,31 Deansgate,Headphones,9,140.0,Male,42,Credit Card,JSON,1260.0,2022,11,November,Q4,36-50,Budget,Medium
+JSON_00148,2023-06-21,Bristol,5 Arndale Centre,Tablet,2,408.0,Female,32,Credit Card,JSON,816.0,2023,6,June,Q2,26-35,Mid-Range,Low
+JSON_00149,2023-03-30,Bristol,44 Clifton Rd,Smartphone,5,825.0,Male,34,Credit Card,JSON,4125.0,2023,3,March,Q1,26-35,Premium,Medium
+JSON_00150,2023-07-22,Manchester,44 Clifton Rd,Headphones,1,244.0,Female,41,Debit Card,JSON,244.0,2023,7,July,Q3,36-50,Budget,Low
+JSON_00151,2023-11-12,Bristol,22 Kings Road,Tablet,9,458.0,Male,59,Debit Card,JSON,4122.0,2023,11,November,Q4,50+,Mid-Range,Medium
+JSON_00152,2023-07-11,Manchester,3 Royal Mile,Smartphone,3,656.0,Male,40,Credit Card,JSON,1968.0,2023,7,July,Q3,36-50,Mid-Range,Medium
+JSON_00153,2022-03-23,Edinburgh,7 Broad St,Laptop,7,1080.0,Female,49,Cash,JSON,7560.0,2022,3,March,Q1,36-50,Luxury,High
+JSON_00154,2022-08-11,Manchester,14 Oxford St,Smartphone,3,882.0,Female,23,Debit Card,JSON,2646.0,2022,8,August,Q3,18-25,Premium,Medium
+JSON_00155,2023-02-16,Edinburgh,22 Kings Road,Laptop,5,1123.0,Male,39,Credit Card,JSON,5615.0,2023,2,February,Q1,36-50,Luxury,High
+JSON_00156,2023-02-05,Manchester,7 Broad St,Tablet,1,591.0,Female,43,Debit Card,JSON,591.0,2023,2,February,Q1,36-50,Mid-Range,Low
+JSON_00157,2022-10-12,Edinburgh,31 Deansgate,Laptop,3,913.0,Female,29,Debit Card,JSON,2739.0,2022,10,October,Q4,26-35,Premium,Medium
+JSON_00158,2022-03-20,Birmingham,10 Bullring,Headphones,7,162.0,Female,51,Credit Card,JSON,1134.0,2022,3,March,Q1,50+,Budget,Medium
+JSON_00159,2023-02-01,London,6 Cabot Circus,Laptop,7,903.0,Male,46,Debit Card,JSON,6321.0,2023,2,February,Q1,36-50,Premium,High
+JSON_00160,2022-01-22,Birmingham,5 Arndale Centre,Tablet,3,574.0,Male,61,Cash,JSON,1722.0,2022,1,January,Q1,50+,Mid-Range,Medium
+JSON_00161,2023-10-21,London,6 Cabot Circus,Headphones,3,316.0,Male,18,Credit Card,JSON,948.0,2023,10,October,Q4,18-25,Mid-Range,Low
+JSON_00162,2023-06-08,Manchester,5 Arndale Centre,Tablet,8,588.0,Female,63,Cash,JSON,4704.0,2023,6,June,Q2,50+,Mid-Range,Medium
+JSON_00163,2022-01-27,,44 Clifton Rd,Tv,4,1202.0,Male,20,Cash,JSON,4808.0,2022,1,January,Q1,18-25,Luxury,Medium
+JSON_00164,2023-07-12,Unknown,6 Cabot Circus,Tablet,7,423.0,Male,61,Cash,JSON,2961.0,2023,7,July,Q3,50+,Mid-Range,Medium
+JSON_00165,2023-05-16,Bristol,19 Princes St,Tv,8,1212.0,Female,28,Cash,JSON,9696.0,2023,5,May,Q2,26-35,Luxury,High
+JSON_00166,2022-12-04,,6 Cabot Circus,Tv,6,1167.0,Female,28,Cash,JSON,7002.0,2022,12,December,Q4,26-35,Luxury,High
+JSON_00167,2022-08-02,Birmingham,14 Oxford St,Tv,1,1251.0,Female,63,Debit Card,JSON,1251.0,2022,8,August,Q3,50+,Luxury,Medium
+JSON_00168,2022-08-30,Edinburgh,3 Royal Mile,Tablet,2,560.0,Male,50,Cash,JSON,1120.0,2022,8,August,Q3,36-50,Mid-Range,Medium
+JSON_00169,2022-04-13,Manchester,8 Canary Wharf,Headphones,7,206.0,Female,63,Credit Card,JSON,1442.0,2022,4,April,Q2,50+,Budget,Medium
+JSON_00170,2022-11-01,Birmingham,5 Arndale Centre,Laptop,3,1005.0,Male,23,Cash,JSON,3015.0,2022,11,November,Q4,18-25,Luxury,Medium
+JSON_00171,2023-11-21,Edinburgh,8 Canary Wharf,Tv,4,1263.0,Female,64,Debit Card,JSON,5052.0,2023,11,November,Q4,50+,Luxury,High
+JSON_00172,2022-11-10,,19 Princes St,Smartphone,3,857.0,Male,58,Credit Card,JSON,2571.0,2022,11,November,Q4,50+,Premium,Medium
+JSON_00173,2023-06-08,Bristol,5 Arndale Centre,Smartphone,3,895.0,Female,36,Debit Card,JSON,2685.0,2023,6,June,Q2,36-50,Premium,Medium
+JSON_00174,2022-11-05,Unknown,44 Clifton Rd,Tablet,3,535.0,Female,35,Credit Card,JSON,1605.0,2022,11,November,Q4,26-35,Mid-Range,Medium
+JSON_00175,2022-11-08,London,10 Bullring,Laptop,3,1049.0,Female,27,Debit Card,JSON,3147.0,2022,11,November,Q4,26-35,Luxury,Medium
+JSON_00176,2022-07-26,London,6 Cabot Circus,Smartphone,1,742.0,Female,38,Debit Card,JSON,742.0,2022,7,July,Q3,36-50,Premium,Low
+JSON_00177,2023-05-31,Edinburgh,44 Clifton Rd,Laptop,4,923.0,Female,41,Credit Card,JSON,3692.0,2023,5,May,Q2,36-50,Premium,Medium
+JSON_00178,2022-09-07,Bristol,7 Broad St,Tv,4,1245.0,Female,32,Credit Card,JSON,4980.0,2022,9,September,Q3,26-35,Luxury,Medium
+JSON_00179,2022-09-03,Bristol,31 Deansgate,Tablet,3,642.0,Male,35,Cash,JSON,1926.0,2022,9,September,Q3,26-35,Mid-Range,Medium
+JSON_00180,2023-04-23,Unknown,7 Broad St,Tv,2,1175.0,Male,54,Cash,JSON,2350.0,2023,4,April,Q2,50+,Luxury,Medium
+JSON_00181,2023-01-16,Unknown,8 Canary Wharf,Headphones,8,191.0,Male,42,Credit Card,JSON,1528.0,2023,1,January,Q1,36-50,Budget,Medium
+JSON_00182,2022-03-07,Birmingham,10 Bullring,Tv,5,1238.0,Male,18,Cash,JSON,6190.0,2022,3,March,Q1,18-25,Luxury,High
+JSON_00183,2023-08-15,Manchester,5 Arndale Centre,Smartphone,9,844.0,Male,22,Debit Card,JSON,7596.0,2023,8,August,Q3,18-25,Premium,High
+JSON_00184,2022-10-11,London,22 Kings Road,Tablet,5,456.0,Male,54,Cash,JSON,2280.0,2022,10,October,Q4,50+,Mid-Range,Medium
+JSON_00185,2022-06-05,Unknown,22 Kings Road,Tv,6,1269.0,Female,37,Credit Card,JSON,7614.0,2022,6,June,Q2,36-50,Luxury,High
+JSON_00186,2022-01-01,Unknown,22 Kings Road,Laptop,6,936.0,Male,22,Cash,JSON,5616.0,2022,1,January,Q1,18-25,Premium,High
+JSON_00187,2022-10-03,Bristol,7 Broad St,Tv,8,1355.0,Male,60,Credit Card,JSON,10840.0,2022,10,October,Q4,50+,Luxury,Very High
+JSON_00188,2022-02-08,Unknown,22 Kings Road,Laptop,2,949.0,Male,61,Credit Card,JSON,1898.0,2022,2,February,Q1,50+,Premium,Medium
+JSON_00189,2023-01-10,Manchester,6 Cabot Circus,Tablet,1,451.0,Male,25,Cash,JSON,451.0,2023,1,January,Q1,18-25,Mid-Range,Low
+JSON_00190,2022-08-06,Birmingham,31 Deansgate,Headphones,2,322.0,Female,34,Credit Card,JSON,644.0,2022,8,August,Q3,26-35,Mid-Range,Low
+JSON_00191,2022-01-01,Birmingham,3 Royal Mile,Tv,5,1368.0,Female,22,Cash,JSON,6840.0,2022,1,January,Q1,18-25,Luxury,High
+JSON_00192,2023-07-29,London,3 Royal Mile,Laptop,9,1093.0,Male,65,Cash,JSON,9837.0,2023,7,July,Q3,50+,Luxury,High
+JSON_00193,2022-11-20,Manchester,6 Cabot Circus,Tv,6,1226.0,Female,21,Credit Card,JSON,7356.0,2022,11,November,Q4,18-25,Luxury,High
+JSON_00194,2022-10-06,Birmingham,5 Arndale Centre,Smartphone,1,731.0,Female,24,Cash,JSON,731.0,2022,10,October,Q4,18-25,Premium,Low
+JSON_00195,2022-05-23,Bristol,22 Kings Road,Headphones,9,205.0,Male,66,Cash,JSON,1845.0,2022,5,May,Q2,50+,Budget,Medium
+JSON_00196,2023-09-14,,19 Princes St,Smartphone,2,751.0,Female,26,Debit Card,JSON,1502.0,2023,9,September,Q3,26-35,Premium,Medium
+JSON_00197,2023-03-30,Edinburgh,5 Arndale Centre,Headphones,9,201.0,Female,22,Credit Card,JSON,1809.0,2023,3,March,Q1,18-25,Budget,Medium
+JSON_00198,2022-12-09,,19 Princes St,Headphones,2,357.0,Female,60,Cash,JSON,714.0,2022,12,December,Q4,50+,Mid-Range,Low
+JSON_00199,2022-04-27,Edinburgh,10 Bullring,Headphones,9,376.0,Female,28,Debit Card,JSON,3384.0,2022,4,April,Q2,26-35,Mid-Range,Medium
+JSON_00200,2022-11-30,Bristol,44 Clifton Rd,Tablet,5,540.0,Female,63,Debit Card,JSON,2700.0,2022,11,November,Q4,50+,Mid-Range,Medium
+JSON_00201,2022-04-16,Edinburgh,19 Princes St,Headphones,2,164.0,Female,66,Cash,JSON,328.0,2022,4,April,Q2,50+,Budget,Low
+JSON_00202,2022-09-20,Unknown,31 Deansgate,Tablet,7,488.0,Male,48,Debit Card,JSON,3416.0,2022,9,September,Q3,36-50,Mid-Range,Medium
+JSON_00203,2022-02-05,Edinburgh,31 Deansgate,Tv,6,1338.0,Male,18,Cash,JSON,8028.0,2022,2,February,Q1,18-25,Luxury,High
+JSON_00204,2022-04-28,Bristol,7 Broad St,Laptop,9,1040.0,Female,26,Debit Card,JSON,9360.0,2022,4,April,Q2,26-35,Luxury,High
+JSON_00205,2023-08-07,London,31 Deansgate,Laptop,5,1020.0,Female,67,Debit Card,JSON,5100.0,2023,8,August,Q3,50+,Luxury,High
+JSON_00206,2022-05-26,Birmingham,19 Princes St,Tablet,1,566.0,Male,67,Cash,JSON,566.0,2022,5,May,Q2,50+,Mid-Range,Low
+JSON_00207,2023-09-23,Bristol,10 Bullring,Tv,6,1257.0,Female,54,Debit Card,JSON,7542.0,2023,9,September,Q3,50+,Luxury,High
+JSON_00208,2023-10-12,London,19 Princes St,Smartphone,9,848.0,Female,42,Credit Card,JSON,7632.0,2023,10,October,Q4,36-50,Premium,High
+JSON_00209,2023-01-09,Bristol,6 Cabot Circus,Smartphone,9,795.0,Male,28,Debit Card,JSON,7155.0,2023,1,January,Q1,26-35,Premium,High
+JSON_00210,2023-07-08,Unknown,10 Bullring,Tablet,4,467.0,Female,54,Cash,JSON,1868.0,2023,7,July,Q3,50+,Mid-Range,Medium
+JSON_00211,2022-03-11,London,10 Bullring,Tablet,4,472.0,Male,66,Credit Card,JSON,1888.0,2022,3,March,Q1,50+,Mid-Range,Medium
+JSON_00212,2022-05-29,,44 Clifton Rd,Tablet,2,571.0,Male,61,Cash,JSON,1142.0,2022,5,May,Q2,50+,Mid-Range,Medium
+JSON_00213,2023-12-28,Edinburgh,7 Broad St,Laptop,6,985.0,Male,52,Credit Card,JSON,5910.0,2023,12,December,Q4,50+,Premium,High
+JSON_00214,2023-04-22,Unknown,3 Royal Mile,Tablet,9,585.0,Male,33,Credit Card,JSON,5265.0,2023,4,April,Q2,26-35,Mid-Range,High
+JSON_00215,2023-10-10,Edinburgh,3 Royal Mile,Tv,7,1294.0,Female,68,Credit Card,JSON,9058.0,2023,10,October,Q4,50+,Luxury,High
+JSON_00216,2022-11-17,London,19 Princes St,Headphones,5,233.0,Female,23,Credit Card,JSON,1165.0,2022,11,November,Q4,18-25,Budget,Medium
+JSON_00217,2023-07-04,Edinburgh,8 Canary Wharf,Laptop,4,1144.0,Male,40,Credit Card,JSON,4576.0,2023,7,July,Q3,36-50,Luxury,Medium
+JSON_00218,2023-03-25,Birmingham,5 Arndale Centre,Headphones,4,234.0,Female,40,Credit Card,JSON,936.0,2023,3,March,Q1,36-50,Budget,Low
+JSON_00219,2023-02-10,Birmingham,5 Arndale Centre,Tablet,6,454.0,Female,54,Credit Card,JSON,2724.0,2023,2,February,Q1,50+,Mid-Range,Medium
+JSON_00220,2023-03-05,Birmingham,8 Canary Wharf,Tablet,8,441.0,Female,47,Credit Card,JSON,3528.0,2023,3,March,Q1,36-50,Mid-Range,Medium
+JSON_00221,2023-02-09,Birmingham,19 Princes St,Smartphone,2,663.0,Male,35,Credit Card,JSON,1326.0,2023,2,February,Q1,26-35,Mid-Range,Medium
+JSON_00222,2022-09-10,,5 Arndale Centre,Tablet,4,409.0,Male,31,Cash,JSON,1636.0,2022,9,September,Q3,26-35,Mid-Range,Medium
+JSON_00223,2022-01-25,Bristol,3 Royal Mile,Headphones,2,260.0,Female,38,Credit Card,JSON,520.0,2022,1,January,Q1,36-50,Budget,Low
+JSON_00224,2022-01-12,Edinburgh,14 Oxford St,Tablet,4,478.0,Female,46,Debit Card,JSON,1912.0,2022,1,January,Q1,36-50,Mid-Range,Medium
+JSON_00225,2023-04-12,Unknown,10 Bullring,Headphones,5,259.0,Male,51,Credit Card,JSON,1295.0,2023,4,April,Q2,50+,Budget,Medium
+JSON_00226,2022-09-10,Unknown,31 Deansgate,Tv,9,1275.0,Male,36,Cash,JSON,11475.0,2022,9,September,Q3,36-50,Luxury,Very High
+JSON_00227,2023-05-09,Birmingham,6 Cabot Circus,Smartphone,1,722.0,Female,21,Debit Card,JSON,722.0,2023,5,May,Q2,18-25,Premium,Low
+JSON_00228,2022-08-09,Edinburgh,44 Clifton Rd,Tv,6,1252.0,Male,67,Debit Card,JSON,7512.0,2022,8,August,Q3,50+,Luxury,High
+JSON_00229,2023-04-28,Unknown,3 Royal Mile,Headphones,6,320.0,Female,24,Cash,JSON,1920.0,2023,4,April,Q2,18-25,Mid-Range,Medium
+JSON_00230,2023-02-09,,44 Clifton Rd,Headphones,5,312.0,Female,40,Credit Card,JSON,1560.0,2023,2,February,Q1,36-50,Mid-Range,Medium
+JSON_00232,2022-11-04,Unknown,14 Oxford St,Smartphone,4,837.0,Female,69,Credit Card,JSON,3348.0,2022,11,November,Q4,50+,Premium,Medium
+JSON_00233,2023-02-26,Manchester,14 Oxford St,Smartphone,1,870.0,Male,34,Cash,JSON,870.0,2023,2,February,Q1,26-35,Premium,Low
+JSON_00234,2022-01-29,London,8 Canary Wharf,Tv,2,1279.0,Female,57,Cash,JSON,2558.0,2022,1,January,Q1,50+,Luxury,Medium
+JSON_00235,2023-12-27,London,10 Bullring,Tablet,1,646.0,Female,40,Cash,JSON,646.0,2023,12,December,Q4,36-50,Mid-Range,Low
+JSON_00236,2022-03-28,Bristol,44 Clifton Rd,Smartphone,8,809.0,Male,40,Debit Card,JSON,6472.0,2022,3,March,Q1,36-50,Premium,High
+JSON_00237,2023-10-26,London,6 Cabot Circus,Tv,4,1328.0,Male,57,Credit Card,JSON,5312.0,2023,10,October,Q4,50+,Luxury,High
+JSON_00238,2023-01-26,Birmingham,7 Broad St,Tablet,3,579.0,Male,22,Cash,JSON,1737.0,2023,1,January,Q1,18-25,Mid-Range,Medium
+JSON_00239,2022-12-26,London,3 Royal Mile,Laptop,2,980.0,Male,67,Debit Card,JSON,1960.0,2022,12,December,Q4,50+,Premium,Medium
+JSON_00240,2023-09-09,London,3 Royal Mile,Tv,7,1275.0,Female,67,Credit Card,JSON,8925.0,2023,9,September,Q3,50+,Luxury,High
+JSON_00241,2023-01-09,Bristol,3 Royal Mile,Headphones,2,269.0,Male,27,Debit Card,JSON,538.0,2023,1,January,Q1,26-35,Budget,Low
+JSON_00242,2023-05-03,Birmingham,31 Deansgate,Tv,9,1332.0,Female,39,Credit Card,JSON,11988.0,2023,5,May,Q2,36-50,Luxury,Very High
+JSON_00243,2023-11-17,London,44 Clifton Rd,Tablet,5,571.0,Male,49,Credit Card,JSON,2855.0,2023,11,November,Q4,36-50,Mid-Range,Medium
+JSON_00244,2022-05-29,Bristol,19 Princes St,Tv,5,1382.0,Female,25,Credit Card,JSON,6910.0,2022,5,May,Q2,18-25,Luxury,High
+JSON_00245,2022-12-11,,7 Broad St,Tablet,2,485.0,Female,46,Cash,JSON,970.0,2022,12,December,Q4,36-50,Mid-Range,Low
+JSON_00246,2023-02-11,Edinburgh,10 Bullring,Tablet,6,449.0,Male,54,Cash,JSON,2694.0,2023,2,February,Q1,50+,Mid-Range,Medium
+JSON_00247,2022-01-23,Bristol,7 Broad St,Tv,7,1340.0,Female,64,Cash,JSON,9380.0,2022,1,January,Q1,50+,Luxury,High
+JSON_00249,2022-10-29,Unknown,10 Bullring,Laptop,2,1116.0,Male,65,Cash,JSON,2232.0,2022,10,October,Q4,50+,Luxury,Medium
+CSV_00001,2022-03-11,Edinburgh,19 Princes St,Tv,3,703.2803415815155,Female,21,Debit Card,CSV,2109.8410247445463,2022,3,March,Q1,18-25,Premium,Medium
+CSV_00002,2022-08-15,Edinburgh,19 Princes St,Headphones,4,526.4411170845269,Male,57,Debit Card,CSV,2105.7644683381077,2022,8,August,Q3,50+,Mid-Range,Medium
+CSV_00003,2022-07-07,Manchester,5 Arndale Centre,Headphones,6,520.2777516006307,Male,24,Cash,CSV,3121.666509603784,2022,7,July,Q3,18-25,Mid-Range,Medium
+CSV_00004,2023-06-20,Bristol,44 Clifton Rd,Smartphone,7,858.9903450606942,Male,48,Debit Card,CSV,6012.932415424859,2023,6,June,Q2,36-50,Premium,High
+CSV_00005,2022-03-17,Birmingham,7 Broad St,Tv,6,1471.1507047138325,Male,48,Debit Card,CSV,8826.904228282994,2022,3,March,Q1,36-50,Luxury,High
+CSV_00006,2023-04-26,Edinburgh,19 Princes St,Headphones,7,494.2752029968732,Male,45,Debit Card,CSV,3459.926420978112,2023,4,April,Q2,36-50,Mid-Range,Medium
+CSV_00007,2023-02-05,London,8 Canary Wharf,Smartphone,6,917.8837835331724,Female,64,Debit Card,CSV,5507.302701199034,2023,2,February,Q1,50+,Premium,High
+CSV_00008,2023-02-04,Birmingham,10 Bullring,Tablet,7,195.16200501382295,Male,27,Credit Card,CSV,1366.1340350967607,2023,2,February,Q1,26-35,Budget,Medium
+CSV_00009,2023-09-22,Bristol,6 Cabot Circus,Smartphone,1,1016.2730040321204,Male,62,Debit Card,CSV,1016.2730040321204,2023,9,September,Q3,50+,Luxury,Medium
+CSV_00010,2023-08-04,Birmingham,10 Bullring,Headphones,3,638.7725017798115,Female,66,Cash,CSV,1916.3175053394343,2023,8,August,Q3,50+,Mid-Range,Medium
+CSV_00011,2022-09-17,Bristol,44 Clifton Rd,Laptop,4,1064.7028911580244,Female,52,Cash,CSV,4258.8115646320975,2022,9,September,Q3,50+,Luxury,Medium
+CSV_00012,2023-11-17,Edinburgh,19 Princes St,Tv,6,110.1590530318507,Male,48,Cash,CSV,660.9543181911042,2023,11,November,Q4,36-50,Budget,Low
+CSV_00013,2023-02-18,Bristol,44 Clifton Rd,Tablet,8,318.7290939774496,Male,45,Credit Card,CSV,2549.832751819597,2023,2,February,Q1,36-50,Mid-Range,Medium
+CSV_00014,2023-07-10,Manchester,5 Arndale Centre,Laptop,9,680.1139098774149,Female,60,Credit Card,CSV,6121.025188896734,2023,7,July,Q3,50+,Mid-Range,High
+CSV_00015,2023-11-21,Birmingham,10 Bullring,Laptop,9,1134.972361890594,Female,32,Credit Card,CSV,10214.751257015345,2023,11,November,Q4,26-35,Luxury,Very High
+CSV_00017,2022-05-11,Manchester,5 Arndale Centre,Headphones,5,216.95621241558425,Female,66,Debit Card,CSV,1084.7810620779212,2022,5,May,Q2,50+,Budget,Medium
+CSV_00019,2022-10-16,London,14 Oxford St,Laptop,7,1468.8269152017697,Male,51,Credit Card,CSV,10281.788406412388,2022,10,October,Q4,50+,Luxury,Very High
+CSV_00020,2023-06-13,London,8 Canary Wharf,Smartphone,7,30.760553194845212,Female,51,Cash,CSV,215.32387236391648,2023,6,June,Q2,50+,Budget,Low
+CSV_00021,2022-04-22,Bristol,6 Cabot Circus,Laptop,5,970.4357397265732,Female,33,Debit Card,CSV,4852.178698632866,2022,4,April,Q2,26-35,Premium,Medium
+CSV_00022,2022-10-21,Edinburgh,19 Princes St,Headphones,8,469.5573980717644,Male,68,Debit Card,CSV,3756.459184574115,2022,10,October,Q4,50+,Mid-Range,Medium
+CSV_00023,2022-03-09,Bristol,44 Clifton Rd,Tv,4,1106.5722885058624,Male,57,Cash,CSV,4426.28915402345,2022,3,March,Q1,50+,Luxury,Medium
+CSV_00025,2023-03-12,Edinburgh,3 Royal Mile,Laptop,3,1215.3650569603608,Female,60,Debit Card,CSV,3646.0951708810826,2023,3,March,Q1,50+,Luxury,Medium
+CSV_00026,2022-01-08,Birmingham,7 Broad St,Headphones,8,470.6735586268236,Male,53,Cash,CSV,3765.3884690145887,2022,1,January,Q1,50+,Mid-Range,Medium
+CSV_00027,2023-04-13,London,8 Canary Wharf,Headphones,8,1169.2181607012071,Male,33,Debit Card,CSV,9353.745285609657,2023,4,April,Q2,26-35,Luxury,High
+CSV_00028,2023-05-01,Birmingham,10 Bullring,Headphones,2,856.9802069904288,Male,25,Cash,CSV,1713.9604139808575,2023,5,May,Q2,18-25,Premium,Medium
+CSV_00029,2023-01-01,Birmingham,7 Broad St,Tablet,5,1270.9982977201505,Male,29,Debit Card,CSV,6354.991488600753,2023,1,January,Q1,26-35,Luxury,High
+CSV_00030,2023-11-01,Bristol,6 Cabot Circus,Tv,7,416.8179174179421,Female,55,Credit Card,CSV,2917.7254219255947,2023,11,November,Q4,50+,Mid-Range,Medium
+CSV_00031,2022-12-19,Birmingham,7 Broad St,Smartphone,5,1050.9657957906536,Female,43,Credit Card,CSV,5254.828978953268,2022,12,December,Q4,36-50,Luxury,High
+CSV_00032,2023-03-10,Birmingham,7 Broad St,Headphones,9,1036.3884777972985,Female,28,Credit Card,CSV,9327.496300175686,2023,3,March,Q1,26-35,Luxury,High
+CSV_00033,2022-08-14,Edinburgh,19 Princes St,Tablet,9,1225.1988038995494,Female,47,Credit Card,CSV,11026.789235095945,2022,8,August,Q3,36-50,Luxury,Very High
+CSV_00034,2023-02-21,Edinburgh,3 Royal Mile,Headphones,8,572.18996455636,Female,58,Debit Card,CSV,4577.51971645088,2023,2,February,Q1,50+,Mid-Range,Medium
+CSV_00035,2023-10-24,Manchester,5 Arndale Centre,Laptop,9,1246.316084935616,Male,47,Debit Card,CSV,11216.844764420543,2023,10,October,Q4,36-50,Luxury,Very High
+CSV_00036,2022-09-29,Birmingham,7 Broad St,Smartphone,1,420.1664246907184,Female,45,Debit Card,CSV,420.1664246907184,2022,9,September,Q3,36-50,Mid-Range,Low
+CSV_00037,2023-10-02,Edinburgh,3 Royal Mile,Tv,1,444.6081482666798,Female,42,Debit Card,CSV,444.6081482666798,2023,10,October,Q4,36-50,Mid-Range,Low
+CSV_00038,2022-10-29,Birmingham,7 Broad St,Headphones,9,1401.2877095175722,Female,34,Debit Card,CSV,12611.58938565815,2022,10,October,Q4,26-35,Luxury,Very High
+CSV_00040,2023-10-21,Bristol,44 Clifton Rd,Tablet,8,1183.7669266548228,Male,37,Cash,CSV,9470.135413238582,2023,10,October,Q4,36-50,Luxury,High
+CSV_00041,2022-03-24,Manchester,31 Deansgate,Tv,6,1357.2322586302644,Female,36,Cash,CSV,8143.393551781586,2022,3,March,Q1,36-50,Luxury,High
+CSV_00042,2022-03-14,Edinburgh,3 Royal Mile,Tablet,7,905.1809767412502,Male,36,Debit Card,CSV,6336.266837188751,2022,3,March,Q1,36-50,Premium,High
+CSV_00044,2022-11-30,Bristol,44 Clifton Rd,Smartphone,3,858.0932742135863,Male,21,Credit Card,CSV,2574.2798226407585,2022,11,November,Q4,18-25,Premium,Medium
+CSV_00045,2022-05-07,Bristol,6 Cabot Circus,Tv,6,26.35065950532578,Male,66,Credit Card,CSV,158.10395703195468,2022,5,May,Q2,50+,Budget,Low
+CSV_00046,2023-10-23,Birmingham,10 Bullring,Tablet,2,303.69159974305046,Male,20,Cash,CSV,607.3831994861009,2023,10,October,Q4,18-25,Mid-Range,Low
+CSV_00047,2022-11-20,Bristol,6 Cabot Circus,Headphones,9,1226.8588789068087,Female,49,Cash,CSV,11041.729910161279,2022,11,November,Q4,36-50,Luxury,Very High
+CSV_00048,2023-07-13,Edinburgh,3 Royal Mile,Headphones,6,863.0774896242106,Female,69,Cash,CSV,5178.464937745263,2023,7,July,Q3,50+,Premium,High
+CSV_00049,2023-10-31,Birmingham,10 Bullring,Headphones,6,279.8935493996901,Male,45,Credit Card,CSV,1679.3612963981404,2023,10,October,Q4,36-50,Budget,Medium
+CSV_00050,2022-07-13,Bristol,44 Clifton Rd,Tablet,3,861.0417064773694,Male,58,Cash,CSV,2583.1251194321085,2022,7,July,Q3,50+,Premium,Medium
+CSV_00052,2022-05-22,Bristol,6 Cabot Circus,Headphones,1,615.9490261159325,Female,66,Cash,CSV,615.9490261159325,2022,5,May,Q2,50+,Mid-Range,Low
+CSV_00053,2023-07-09,London,14 Oxford St,Headphones,1,442.1770389420026,Male,66,Credit Card,CSV,442.1770389420026,2023,7,July,Q3,50+,Mid-Range,Low
+CSV_00054,2022-12-10,Birmingham,10 Bullring,Laptop,6,355.29968282063606,Male,41,Cash,CSV,2131.7980969238165,2022,12,December,Q4,36-50,Mid-Range,Medium
+CSV_00055,2023-07-05,Birmingham,10 Bullring,Smartphone,7,980.6723320753426,Female,36,Debit Card,CSV,6864.7063245273985,2023,7,July,Q3,36-50,Premium,High
+CSV_00056,2022-01-19,Bristol,44 Clifton Rd,Headphones,1,1311.613689751756,Male,62,Cash,CSV,1311.613689751756,2022,1,January,Q1,50+,Luxury,Medium
+CSV_00057,2023-03-29,Bristol,44 Clifton Rd,Tv,7,1280.6088046598595,Female,40,Credit Card,CSV,8964.261632619016,2023,3,March,Q1,36-50,Luxury,High
+CSV_00058,2022-11-20,London,8 Canary Wharf,Headphones,4,1180.5678064374506,Female,35,Cash,CSV,4722.271225749802,2022,11,November,Q4,26-35,Luxury,Medium
+CSV_00059,2022-11-28,Edinburgh,19 Princes St,Smartphone,8,413.72975533928025,Male,56,Credit Card,CSV,3309.838042714242,2022,11,November,Q4,50+,Mid-Range,Medium
+CSV_00060,2022-09-23,London,8 Canary Wharf,Headphones,2,917.7536742552676,Female,26,Cash,CSV,1835.5073485105352,2022,9,September,Q3,26-35,Premium,Medium
+CSV_00061,2023-09-21,Birmingham,7 Broad St,Tablet,4,747.98643668227,Male,33,Credit Card,CSV,2991.94574672908,2023,9,September,Q3,26-35,Premium,Medium
+CSV_00062,2023-02-23,London,22 Kings Road,Laptop,9,677.6007900761648,Male,32,Credit Card,CSV,6098.4071106854835,2023,2,February,Q1,26-35,Mid-Range,High
+CSV_00063,2022-10-06,Bristol,44 Clifton Rd,Headphones,1,943.6666377471036,Female,38,Credit Card,CSV,943.6666377471036,2022,10,October,Q4,36-50,Premium,Low
+CSV_00064,2023-01-10,Manchester,5 Arndale Centre,Smartphone,4,390.1015980451403,Female,47,Credit Card,CSV,1560.4063921805612,2023,1,January,Q1,36-50,Mid-Range,Medium
+CSV_00065,2022-12-26,Birmingham,10 Bullring,Smartphone,9,831.5179945505822,Female,53,Cash,CSV,7483.66195095524,2022,12,December,Q4,50+,Premium,High
+CSV_00066,2023-02-25,Edinburgh,19 Princes St,Laptop,5,1119.050912211865,Male,37,Debit Card,CSV,5595.254561059324,2023,2,February,Q1,36-50,Luxury,High
+CSV_00067,2023-03-03,Manchester,5 Arndale Centre,Headphones,2,14.739022156241615,Female,28,Cash,CSV,29.47804431248323,2023,3,March,Q1,26-35,Budget,Low
+CSV_00068,2023-09-20,Bristol,44 Clifton Rd,Tv,8,1480.857545848947,Male,48,Cash,CSV,11846.860366791576,2023,9,September,Q3,36-50,Luxury,Very High
+CSV_00069,2022-12-10,Manchester,5 Arndale Centre,Headphones,5,751.0603304388214,Male,21,Credit Card,CSV,3755.301652194107,2022,12,December,Q4,18-25,Premium,Medium
+CSV_00071,2023-12-09,Bristol,44 Clifton Rd,Tablet,3,1222.73177558638,Male,46,Cash,CSV,3668.1953267591402,2023,12,December,Q4,36-50,Luxury,Medium
+CSV_00072,2022-10-05,Edinburgh,19 Princes St,Smartphone,1,1468.174387862027,Male,66,Cash,CSV,1468.174387862027,2022,10,October,Q4,50+,Luxury,Medium
+CSV_00073,2022-12-09,Bristol,6 Cabot Circus,Laptop,6,469.8970353881507,Female,49,Cash,CSV,2819.382212328904,2022,12,December,Q4,36-50,Mid-Range,Medium
+CSV_00074,2023-01-18,Manchester,31 Deansgate,Smartphone,1,276.0595436861201,Male,56,Debit Card,CSV,276.0595436861201,2023,1,January,Q1,50+,Budget,Low
+CSV_00075,2022-04-21,Edinburgh,19 Princes St,Tv,8,682.2365308679222,Male,34,Debit Card,CSV,5457.892246943377,2022,4,April,Q2,26-35,Mid-Range,High
+CSV_00076,2023-10-26,Manchester,31 Deansgate,Tablet,8,638.3128190197002,Male,38,Cash,CSV,5106.502552157602,2023,10,October,Q4,36-50,Mid-Range,High
+CSV_00077,2022-03-05,Bristol,6 Cabot Circus,Tv,4,1355.1273774995873,Male,62,Debit Card,CSV,5420.509509998349,2022,3,March,Q1,50+,Luxury,High
+CSV_00078,2023-04-21,Bristol,6 Cabot Circus,Tablet,6,1170.737060079049,Female,58,Credit Card,CSV,7024.422360474293,2023,4,April,Q2,50+,Luxury,High
+CSV_00079,2022-05-27,Edinburgh,19 Princes St,Laptop,6,1469.5798050602962,Female,69,Credit Card,CSV,8817.478830361777,2022,5,May,Q2,50+,Luxury,High
+CSV_00080,2022-08-04,Edinburgh,3 Royal Mile,Laptop,6,518.4648109168446,Male,68,Credit Card,CSV,3110.7888655010674,2022,8,August,Q3,50+,Mid-Range,Medium
+CSV_00081,2022-03-23,Birmingham,7 Broad St,Tv,5,1224.0302753700848,Male,64,Debit Card,CSV,6120.151376850425,2022,3,March,Q1,50+,Luxury,High
+CSV_00082,2022-12-03,Birmingham,10 Bullring,Headphones,9,377.4958597790027,Female,36,Debit Card,CSV,3397.4627380110246,2022,12,December,Q4,36-50,Mid-Range,Medium
+CSV_00083,2023-05-09,Birmingham,10 Bullring,Smartphone,5,1382.2121707681388,Female,67,Credit Card,CSV,6911.060853840694,2023,5,May,Q2,50+,Luxury,High
+CSV_00084,2022-11-16,Birmingham,7 Broad St,Headphones,3,931.1524433936538,Female,19,Cash,CSV,2793.4573301809614,2022,11,November,Q4,18-25,Premium,Medium
+CSV_00085,2022-09-21,London,8 Canary Wharf,Smartphone,3,1225.550879118587,Male,47,Debit Card,CSV,3676.6526373557613,2022,9,September,Q3,36-50,Luxury,Medium
+CSV_00086,2022-01-01,London,22 Kings Road,Smartphone,4,128.56045968134174,Female,25,Cash,CSV,514.241838725367,2022,1,January,Q1,18-25,Budget,Low
+CSV_00087,2022-07-13,London,22 Kings Road,Tablet,1,41.7675423514865,Male,51,Credit Card,CSV,41.7675423514865,2022,7,July,Q3,50+,Budget,Low
+CSV_00088,2022-07-07,Birmingham,10 Bullring,Tablet,3,1416.3008415431532,Female,62,Cash,CSV,4248.90252462946,2022,7,July,Q3,50+,Luxury,Medium
+CSV_00089,2023-10-19,Birmingham,10 Bullring,Smartphone,6,1247.3190998377268,Female,33,Credit Card,CSV,7483.9145990263605,2023,10,October,Q4,26-35,Luxury,High
+CSV_00090,2022-07-03,Manchester,5 Arndale Centre,Tablet,2,237.7799538658179,Female,56,Debit Card,CSV,475.5599077316358,2022,7,July,Q3,50+,Budget,Low
+CSV_00091,2022-11-17,Bristol,6 Cabot Circus,Smartphone,7,924.7616674813504,Male,30,Cash,CSV,6473.3316723694525,2022,11,November,Q4,26-35,Premium,High
+CSV_00092,2023-12-27,Bristol,6 Cabot Circus,Smartphone,3,1321.854528424638,Male,49,Credit Card,CSV,3965.5635852739138,2023,12,December,Q4,36-50,Luxury,Medium
+CSV_00093,2023-07-18,Manchester,31 Deansgate,Laptop,4,992.187553957444,Female,67,Credit Card,CSV,3968.750215829776,2023,7,July,Q3,50+,Premium,Medium
+CSV_00094,2022-01-30,Bristol,6 Cabot Circus,Tablet,8,91.92590883822388,Male,40,Credit Card,CSV,735.407270705791,2022,1,January,Q1,36-50,Budget,Low
+CSV_00095,2023-10-01,Manchester,5 Arndale Centre,Tablet,2,334.4752758579877,Male,32,Cash,CSV,668.9505517159754,2023,10,October,Q4,26-35,Mid-Range,Low
+CSV_00096,2022-10-21,Manchester,5 Arndale Centre,Tv,2,0.3033945949853773,Female,25,Cash,CSV,0.6067891899707546,2022,10,October,Q4,18-25,Budget,Low
+CSV_00097,2023-10-30,Edinburgh,3 Royal Mile,Headphones,9,1222.743455889629,Male,36,Cash,CSV,11004.691103006662,2023,10,October,Q4,36-50,Luxury,Very High
+CSV_00098,2022-05-21,Manchester,5 Arndale Centre,Smartphone,4,1355.9090301670271,Female,29,Debit Card,CSV,5423.636120668109,2022,5,May,Q2,26-35,Luxury,High
+CSV_00100,2023-06-07,Bristol,6 Cabot Circus,Smartphone,5,981.773170263058,Male,47,Cash,CSV,4908.86585131529,2023,6,June,Q2,36-50,Premium,Medium
+CSV_00101,2022-10-20,Edinburgh,19 Princes St,Headphones,3,67.69290399611538,Female,65,Debit Card,CSV,203.07871198834613,2022,10,October,Q4,50+,Budget,Low
+CSV_00102,2023-10-20,London,8 Canary Wharf,Tablet,3,1133.2489892222077,Male,24,Cash,CSV,3399.7469676666233,2023,10,October,Q4,18-25,Luxury,Medium
+CSV_00103,2022-01-31,Manchester,31 Deansgate,Headphones,5,239.1904875178529,Male,55,Debit Card,CSV,1195.9524375892645,2022,1,January,Q1,50+,Budget,Medium
+CSV_00104,2022-06-11,Edinburgh,3 Royal Mile,Tv,7,118.56144584187618,Male,53,Credit Card,CSV,829.9301208931332,2022,6,June,Q2,50+,Budget,Low
+CSV_00105,2022-05-29,Edinburgh,19 Princes St,Smartphone,6,1041.1310132521885,Female,18,Cash,CSV,6246.786079513131,2022,5,May,Q2,18-25,Luxury,High
+CSV_00106,2022-02-18,Birmingham,7 Broad St,Tablet,3,1151.2245358927476,Male,61,Debit Card,CSV,3453.6736076782427,2022,2,February,Q1,50+,Luxury,Medium
+CSV_00108,2023-06-25,Edinburgh,3 Royal Mile,Tv,6,1304.2352314412503,Female,43,Credit Card,CSV,7825.4113886475025,2023,6,June,Q2,36-50,Luxury,High
+CSV_00109,2023-11-18,Edinburgh,3 Royal Mile,Tv,7,734.0736762466223,Female,29,Debit Card,CSV,5138.515733726356,2023,11,November,Q4,26-35,Premium,High
+CSV_00111,2023-06-12,Edinburgh,19 Princes St,Laptop,9,379.6808441043775,Female,30,Debit Card,CSV,3417.127596939398,2023,6,June,Q2,26-35,Mid-Range,Medium
+CSV_00112,2022-08-13,Birmingham,10 Bullring,Tablet,9,1148.6017977135689,Female,62,Credit Card,CSV,10337.41617942212,2022,8,August,Q3,50+,Luxury,Very High
+CSV_00113,2023-05-04,Edinburgh,3 Royal Mile,Smartphone,8,294.5658159648394,Female,30,Debit Card,CSV,2356.526527718715,2023,5,May,Q2,26-35,Budget,Medium
+CSV_00114,2023-01-28,Edinburgh,3 Royal Mile,Tablet,4,1156.3032690374534,Female,37,Credit Card,CSV,4625.213076149814,2023,1,January,Q1,36-50,Luxury,Medium
+CSV_00115,2023-07-25,Edinburgh,19 Princes St,Smartphone,6,213.33293461483203,Female,43,Cash,CSV,1279.997607688992,2023,7,July,Q3,36-50,Budget,Medium
+CSV_00116,2023-11-24,Birmingham,7 Broad St,Laptop,3,917.5275314619656,Male,48,Debit Card,CSV,2752.5825943858968,2023,11,November,Q4,36-50,Premium,Medium
+CSV_00117,2022-04-12,London,8 Canary Wharf,Smartphone,1,651.9812290526986,Male,48,Cash,CSV,651.9812290526986,2022,4,April,Q2,36-50,Mid-Range,Low
+CSV_00118,2023-08-19,Manchester,31 Deansgate,Laptop,1,268.4014731368235,Female,50,Credit Card,CSV,268.4014731368235,2023,8,August,Q3,36-50,Budget,Low
+CSV_00119,2023-01-25,Manchester,31 Deansgate,Smartphone,5,1385.8564592238126,Female,35,Credit Card,CSV,6929.282296119063,2023,1,January,Q1,26-35,Luxury,High
+CSV_00120,2022-04-03,Bristol,44 Clifton Rd,Laptop,3,234.6967446526845,Male,61,Cash,CSV,704.0902339580534,2022,4,April,Q2,50+,Budget,Low
+CSV_00121,2023-10-30,Birmingham,7 Broad St,Tv,2,1437.0031608211195,Female,21,Debit Card,CSV,2874.006321642239,2023,10,October,Q4,18-25,Luxury,Medium
+CSV_00122,2022-12-23,Birmingham,10 Bullring,Tablet,9,1371.0198473162764,Male,55,Credit Card,CSV,12339.178625846487,2022,12,December,Q4,50+,Luxury,Very High
+CSV_00123,2023-07-25,Manchester,5 Arndale Centre,Laptop,6,1409.9225485123534,Male,60,Cash,CSV,8459.53529107412,2023,7,July,Q3,50+,Luxury,High
+CSV_00124,2022-12-28,Manchester,31 Deansgate,Laptop,7,1136.9424667159458,Female,64,Credit Card,CSV,7958.597267011621,2022,12,December,Q4,50+,Luxury,High
+CSV_00125,2023-08-19,Birmingham,7 Broad St,Tv,7,1121.7265101865162,Male,39,Cash,CSV,7852.0855713056135,2023,8,August,Q3,36-50,Luxury,High
+CSV_00126,2023-05-27,Manchester,31 Deansgate,Headphones,4,265.882847365774,Male,38,Credit Card,CSV,1063.531389463096,2023,5,May,Q2,36-50,Budget,Medium
+CSV_00127,2023-08-26,Manchester,31 Deansgate,Tablet,7,585.9232335782938,Male,46,Debit Card,CSV,4101.462635048057,2023,8,August,Q3,36-50,Mid-Range,Medium
+CSV_00128,2022-09-04,Bristol,6 Cabot Circus,Tablet,4,1427.755188861549,Male,49,Cash,CSV,5711.020755446196,2022,9,September,Q3,36-50,Luxury,High
+CSV_00129,2023-09-21,London,8 Canary Wharf,Headphones,3,1369.482291432654,Male,56,Debit Card,CSV,4108.446874297962,2023,9,September,Q3,50+,Luxury,Medium
+CSV_00130,2023-11-24,London,22 Kings Road,Laptop,2,564.9662334517368,Male,67,Cash,CSV,1129.9324669034736,2023,11,November,Q4,50+,Mid-Range,Medium
+CSV_00131,2022-09-23,Manchester,5 Arndale Centre,Laptop,4,253.36445274081427,Male,22,Credit Card,CSV,1013.4578109632571,2022,9,September,Q3,18-25,Budget,Medium
+CSV_00132,2023-08-03,London,14 Oxford St,Tv,6,1050.6558351113104,Female,68,Cash,CSV,6303.935010667862,2023,8,August,Q3,50+,Luxury,High
+CSV_00133,2023-12-01,Edinburgh,3 Royal Mile,Smartphone,3,1330.5508840532011,Male,43,Cash,CSV,3991.6526521596033,2023,12,December,Q4,36-50,Luxury,Medium
+CSV_00134,2023-02-03,Edinburgh,19 Princes St,Headphones,7,227.48817449165432,Male,25,Cash,CSV,1592.4172214415803,2023,2,February,Q1,18-25,Budget,Medium
+CSV_00135,2022-09-28,Edinburgh,3 Royal Mile,Smartphone,9,711.0727007389354,Male,64,Debit Card,CSV,6399.654306650418,2022,9,September,Q3,50+,Premium,High
+CSV_00136,2023-06-20,Edinburgh,19 Princes St,Headphones,2,1219.6605700444588,Female,66,Debit Card,CSV,2439.3211400889177,2023,6,June,Q2,50+,Luxury,Medium
+CSV_00137,2022-09-11,Edinburgh,3 Royal Mile,Headphones,7,1124.8748008253774,Male,23,Cash,CSV,7874.123605777642,2022,9,September,Q3,18-25,Luxury,High
+CSV_00138,2022-03-26,Manchester,5 Arndale Centre,Tv,8,599.9710825731356,Female,68,Credit Card,CSV,4799.768660585085,2022,3,March,Q1,50+,Mid-Range,Medium
+CSV_00139,2023-02-24,Edinburgh,3 Royal Mile,Tablet,6,565.510247330968,Male,40,Credit Card,CSV,3393.061483985808,2023,2,February,Q1,36-50,Mid-Range,Medium
+CSV_00140,2022-07-25,Bristol,6 Cabot Circus,Laptop,9,493.50561305242434,Male,64,Credit Card,CSV,4441.550517471819,2022,7,July,Q3,50+,Mid-Range,Medium
+CSV_00141,2022-09-29,Bristol,6 Cabot Circus,Tablet,6,563.1515448629493,Female,27,Debit Card,CSV,3378.909269177696,2022,9,September,Q3,26-35,Mid-Range,Medium
+CSV_00142,2022-01-10,London,8 Canary Wharf,Laptop,1,324.5218200887472,Female,65,Debit Card,CSV,324.5218200887472,2022,1,January,Q1,50+,Mid-Range,Low
+CSV_00143,2022-07-10,Birmingham,10 Bullring,Tv,5,175.34276687241504,Male,58,Debit Card,CSV,876.7138343620752,2022,7,July,Q3,50+,Budget,Low
+CSV_00144,2023-02-11,Birmingham,7 Broad St,Laptop,6,1066.3696986493062,Female,34,Credit Card,CSV,6398.218191895838,2023,2,February,Q1,26-35,Luxury,High
+CSV_00145,2022-09-19,London,14 Oxford St,Smartphone,9,1270.4595579966829,Male,66,Debit Card,CSV,11434.136021970146,2022,9,September,Q3,50+,Luxury,Very High
+CSV_00147,2023-12-29,London,22 Kings Road,Laptop,2,701.7406084195153,Female,50,Cash,CSV,1403.4812168390306,2023,12,December,Q4,36-50,Premium,Medium
+CSV_00148,2022-12-02,Bristol,44 Clifton Rd,Smartphone,1,89.58777402944094,Female,52,Debit Card,CSV,89.58777402944094,2022,12,December,Q4,50+,Budget,Low
+CSV_00149,2023-03-28,Birmingham,7 Broad St,Tablet,9,364.072851139899,Female,39,Debit Card,CSV,3276.655660259091,2023,3,March,Q1,36-50,Mid-Range,Medium
+CSV_00150,2023-01-10,Bristol,6 Cabot Circus,Tv,8,1261.088416967754,Male,36,Debit Card,CSV,10088.707335742032,2023,1,January,Q1,36-50,Luxury,Very High
+CSV_00151,2022-04-23,Edinburgh,19 Princes St,Laptop,8,360.2123664698851,Male,22,Debit Card,CSV,2881.698931759081,2022,4,April,Q2,18-25,Mid-Range,Medium
+CSV_00152,2023-07-23,London,8 Canary Wharf,Tablet,6,868.8076265854024,Female,50,Credit Card,CSV,5212.845759512415,2023,7,July,Q3,36-50,Premium,High
+CSV_00153,2023-03-26,London,8 Canary Wharf,Laptop,3,498.2736752205018,Female,50,Cash,CSV,1494.8210256615052,2023,3,March,Q1,36-50,Mid-Range,Medium
+CSV_00154,2023-02-08,Birmingham,10 Bullring,Tablet,6,420.40624947928313,Male,27,Cash,CSV,2522.437496875699,2023,2,February,Q1,26-35,Mid-Range,Medium
+CSV_00155,2023-07-24,Manchester,5 Arndale Centre,Tv,1,1466.3320112657666,Male,22,Credit Card,CSV,1466.3320112657666,2023,7,July,Q3,18-25,Luxury,Medium
+CSV_00156,2023-11-20,Edinburgh,19 Princes St,Laptop,9,18.4675486597568,Male,27,Credit Card,CSV,166.2079379378112,2023,11,November,Q4,26-35,Budget,Low
+CSV_00157,2023-08-09,Birmingham,7 Broad St,Tv,2,1449.6597307198276,Male,56,Debit Card,CSV,2899.3194614396552,2023,8,August,Q3,50+,Luxury,Medium
+CSV_00158,2022-04-18,Edinburgh,3 Royal Mile,Headphones,9,897.8380452644258,Male,19,Credit Card,CSV,8080.542407379832,2022,4,April,Q2,18-25,Premium,High
+CSV_00159,2023-12-20,Manchester,5 Arndale Centre,Headphones,6,981.642060884076,Male,49,Credit Card,CSV,5889.852365304456,2023,12,December,Q4,36-50,Premium,High
+CSV_00160,2022-09-15,Birmingham,10 Bullring,Tv,4,178.5306804982868,Male,43,Cash,CSV,714.1227219931473,2022,9,September,Q3,36-50,Budget,Low
+CSV_00161,2022-09-05,Bristol,44 Clifton Rd,Laptop,6,900.3276312487076,Female,42,Cash,CSV,5401.965787492245,2022,9,September,Q3,36-50,Premium,High
+CSV_00162,2022-01-07,London,14 Oxford St,Tablet,1,767.1841198236255,Male,18,Credit Card,CSV,767.1841198236255,2022,1,January,Q1,18-25,Premium,Low
+CSV_00164,2023-01-02,Birmingham,10 Bullring,Tablet,5,1207.603698186914,Male,26,Debit Card,CSV,6038.01849093457,2023,1,January,Q1,26-35,Luxury,High
+CSV_00165,2022-02-12,Birmingham,10 Bullring,Laptop,8,973.080840611721,Female,37,Cash,CSV,7784.646724893768,2022,2,February,Q1,36-50,Premium,High
+CSV_00167,2022-11-10,Manchester,5 Arndale Centre,Smartphone,8,976.5946697569276,Female,47,Debit Card,CSV,7812.757358055421,2022,11,November,Q4,36-50,Premium,High
+CSV_00168,2022-06-13,Manchester,5 Arndale Centre,Laptop,6,353.287619879889,Female,63,Debit Card,CSV,2119.725719279334,2022,6,June,Q2,50+,Mid-Range,Medium
+CSV_00169,2023-11-22,London,8 Canary Wharf,Laptop,7,493.7807014882045,Male,23,Debit Card,CSV,3456.4649104174314,2023,11,November,Q4,18-25,Mid-Range,Medium
+CSV_00170,2023-10-11,London,8 Canary Wharf,Tv,1,1159.8192428037323,Male,19,Cash,CSV,1159.8192428037323,2023,10,October,Q4,18-25,Luxury,Medium
+CSV_00171,2023-02-24,Birmingham,7 Broad St,Laptop,6,938.9157193230108,Male,32,Credit Card,CSV,5633.494315938065,2023,2,February,Q1,26-35,Premium,High
+CSV_00172,2022-08-02,Birmingham,7 Broad St,Laptop,9,552.2125727674493,Male,41,Debit Card,CSV,4969.9131549070435,2022,8,August,Q3,36-50,Mid-Range,Medium
+CSV_00173,2023-01-20,Birmingham,7 Broad St,Tv,6,155.18762006617325,Female,46,Cash,CSV,931.1257203970395,2023,1,January,Q1,36-50,Budget,Low
+CSV_00174,2023-09-13,Manchester,5 Arndale Centre,Tv,5,996.2148957991748,Male,21,Cash,CSV,4981.0744789958735,2023,9,September,Q3,18-25,Premium,Medium
+CSV_00175,2023-10-27,Edinburgh,3 Royal Mile,Tv,8,1088.0493325446744,Female,69,Cash,CSV,8704.394660357395,2023,10,October,Q4,50+,Luxury,High
+CSV_00176,2022-06-26,Bristol,44 Clifton Rd,Headphones,4,334.3980066909886,Female,50,Cash,CSV,1337.5920267639544,2022,6,June,Q2,36-50,Mid-Range,Medium
+CSV_00177,2022-04-19,Bristol,6 Cabot Circus,Headphones,9,458.22412006691775,Male,22,Credit Card,CSV,4124.01708060226,2022,4,April,Q2,18-25,Mid-Range,Medium
+CSV_00179,2022-02-14,Bristol,6 Cabot Circus,Headphones,4,1085.001838230993,Male,19,Cash,CSV,4340.007352923972,2022,2,February,Q1,18-25,Luxury,Medium
+CSV_00180,2023-02-18,Manchester,5 Arndale Centre,Tablet,6,562.7214809149285,Female,59,Debit Card,CSV,3376.328885489571,2023,2,February,Q1,50+,Mid-Range,Medium
+CSV_00181,2023-12-14,Manchester,31 Deansgate,Laptop,3,872.4042929530441,Female,56,Debit Card,CSV,2617.212878859132,2023,12,December,Q4,50+,Premium,Medium
+CSV_00182,2023-05-24,Edinburgh,3 Royal Mile,Smartphone,8,565.240165637315,Female,50,Debit Card,CSV,4521.92132509852,2023,5,May,Q2,36-50,Mid-Range,Medium
+CSV_00183,2023-03-25,Manchester,5 Arndale Centre,Smartphone,8,700.1804033226032,Male,30,Credit Card,CSV,5601.4432265808255,2023,3,March,Q1,26-35,Premium,High
+CSV_00184,2022-11-13,Manchester,5 Arndale Centre,Tv,1,602.5529044013256,Female,43,Cash,CSV,602.5529044013256,2022,11,November,Q4,36-50,Mid-Range,Low
+CSV_00185,2022-11-10,Bristol,6 Cabot Circus,Headphones,1,1422.3072459610896,Male,66,Credit Card,CSV,1422.3072459610896,2022,11,November,Q4,50+,Luxury,Medium
+CSV_00186,2023-01-22,Birmingham,10 Bullring,Tv,9,1316.9916227868373,Male,49,Credit Card,CSV,11852.924605081536,2023,1,January,Q1,36-50,Luxury,Very High
+CSV_00187,2023-09-24,London,14 Oxford St,Tablet,6,644.088397281031,Female,33,Cash,CSV,3864.530383686186,2023,9,September,Q3,26-35,Mid-Range,Medium
+CSV_00188,2022-07-18,Edinburgh,19 Princes St,Smartphone,3,716.898872654941,Male,19,Cash,CSV,2150.696617964823,2022,7,July,Q3,18-25,Premium,Medium
+CSV_00190,2022-04-26,London,14 Oxford St,Tablet,8,1470.7317480338263,Female,19,Cash,CSV,11765.85398427061,2022,4,April,Q2,18-25,Luxury,Very High
+CSV_00191,2023-11-25,Edinburgh,19 Princes St,Headphones,3,496.0532380152813,Male,21,Debit Card,CSV,1488.1597140458439,2023,11,November,Q4,18-25,Mid-Range,Medium
+CSV_00193,2022-11-10,Edinburgh,3 Royal Mile,Tv,8,733.7171048134205,Female,56,Credit Card,CSV,5869.736838507364,2022,11,November,Q4,50+,Premium,High
+CSV_00194,2023-12-05,London,14 Oxford St,Tablet,3,518.5922762141347,Female,26,Debit Card,CSV,1555.776828642404,2023,12,December,Q4,26-35,Mid-Range,Medium
+CSV_00195,2023-07-30,Bristol,44 Clifton Rd,Tablet,1,1322.6046783040158,Male,39,Credit Card,CSV,1322.6046783040158,2023,7,July,Q3,36-50,Luxury,Medium
+CSV_00196,2023-09-08,Edinburgh,3 Royal Mile,Laptop,6,196.5964465320184,Male,19,Credit Card,CSV,1179.5786791921105,2023,9,September,Q3,18-25,Budget,Medium
+CSV_00197,2022-06-27,Manchester,31 Deansgate,Tablet,1,610.1747014740818,Male,35,Credit Card,CSV,610.1747014740818,2022,6,June,Q2,26-35,Mid-Range,Low
+CSV_00198,2022-08-10,London,14 Oxford St,Tv,3,419.2188802805473,Male,49,Cash,CSV,1257.656640841642,2022,8,August,Q3,36-50,Mid-Range,Medium
+CSV_00199,2023-08-09,Bristol,6 Cabot Circus,Laptop,4,1142.8647734515637,Male,21,Debit Card,CSV,4571.459093806255,2023,8,August,Q3,18-25,Luxury,Medium
+CSV_00200,2022-06-10,Manchester,31 Deansgate,Tablet,5,247.5694183248173,Male,39,Credit Card,CSV,1237.8470916240865,2022,6,June,Q2,36-50,Budget,Medium
+CSV_00201,2022-04-30,Bristol,44 Clifton Rd,Headphones,3,966.9558260890528,Female,42,Credit Card,CSV,2900.8674782671587,2022,4,April,Q2,36-50,Premium,Medium
+CSV_00202,2022-08-18,Bristol,44 Clifton Rd,Smartphone,7,1251.7941564083665,Male,50,Credit Card,CSV,8762.559094858565,2022,8,August,Q3,36-50,Luxury,High
+CSV_00203,2022-04-01,Birmingham,7 Broad St,Headphones,4,978.8141472103983,Male,62,Debit Card,CSV,3915.2565888415934,2022,4,April,Q2,50+,Premium,Medium
+CSV_00204,2023-04-04,Bristol,6 Cabot Circus,Smartphone,1,1258.6864088027266,Female,28,Credit Card,CSV,1258.6864088027266,2023,4,April,Q2,26-35,Luxury,Medium
+CSV_00206,2022-05-05,Birmingham,7 Broad St,Laptop,3,524.9497721308514,Female,46,Debit Card,CSV,1574.8493163925543,2022,5,May,Q2,36-50,Mid-Range,Medium
+CSV_00207,2023-10-27,Birmingham,7 Broad St,Smartphone,2,811.1751746756062,Male,41,Debit Card,CSV,1622.3503493512123,2023,10,October,Q4,36-50,Premium,Medium
+CSV_00208,2023-07-17,Edinburgh,3 Royal Mile,Laptop,5,1469.7886525886972,Female,66,Credit Card,CSV,7348.943262943486,2023,7,July,Q3,50+,Luxury,High
+CSV_00209,2023-11-25,London,8 Canary Wharf,Tablet,2,76.10125472178436,Male,38,Cash,CSV,152.20250944356872,2023,11,November,Q4,36-50,Budget,Low
+CSV_00210,2023-04-03,Birmingham,7 Broad St,Tv,9,149.93050989859515,Female,24,Cash,CSV,1349.3745890873563,2023,4,April,Q2,18-25,Budget,Medium
+CSV_00212,2022-08-10,Birmingham,7 Broad St,Smartphone,8,757.4961261633891,Female,43,Credit Card,CSV,6059.969009307113,2022,8,August,Q3,36-50,Premium,High
+CSV_00213,2023-03-14,Bristol,44 Clifton Rd,Headphones,2,1084.903557215216,Female,57,Debit Card,CSV,2169.807114430432,2023,3,March,Q1,50+,Luxury,Medium
+CSV_00214,2023-12-22,Bristol,44 Clifton Rd,Tablet,8,886.1031875726342,Male,33,Credit Card,CSV,7088.825500581073,2023,12,December,Q4,26-35,Premium,High
+CSV_00215,2022-06-30,Bristol,6 Cabot Circus,Smartphone,8,358.4312782833967,Male,26,Debit Card,CSV,2867.4502262671735,2022,6,June,Q2,26-35,Mid-Range,Medium
+CSV_00216,2022-08-11,Edinburgh,3 Royal Mile,Smartphone,5,890.3865035177411,Male,48,Cash,CSV,4451.932517588705,2022,8,August,Q3,36-50,Premium,Medium
+CSV_00217,2022-09-25,Edinburgh,3 Royal Mile,Tablet,7,970.8937746590068,Female,47,Cash,CSV,6796.256422613047,2022,9,September,Q3,36-50,Premium,High
+CSV_00218,2022-12-30,Birmingham,7 Broad St,Smartphone,2,266.9852432602757,Female,67,Credit Card,CSV,533.9704865205514,2022,12,December,Q4,50+,Budget,Low
+CSV_00219,2023-09-30,Edinburgh,3 Royal Mile,Laptop,5,1448.4183444312991,Female,61,Debit Card,CSV,7242.091722156496,2023,9,September,Q3,50+,Luxury,High
+CSV_00220,2022-02-08,Bristol,44 Clifton Rd,Smartphone,8,468.5115975582203,Male,30,Cash,CSV,3748.092780465762,2022,2,February,Q1,26-35,Mid-Range,Medium
+CSV_00221,2023-01-18,Edinburgh,19 Princes St,Laptop,2,147.88049782950824,Male,39,Credit Card,CSV,295.7609956590165,2023,1,January,Q1,36-50,Budget,Low
+CSV_00222,2022-09-23,Edinburgh,19 Princes St,Smartphone,5,385.7983010301444,Female,52,Credit Card,CSV,1928.9915051507219,2022,9,September,Q3,50+,Mid-Range,Medium
+CSV_00223,2023-05-05,London,14 Oxford St,Tv,7,1044.298327648386,Male,51,Cash,CSV,7310.088293538702,2023,5,May,Q2,50+,Luxury,High
+CSV_00224,2023-02-03,London,8 Canary Wharf,Headphones,2,402.2007947559528,Male,56,Cash,CSV,804.4015895119056,2023,2,February,Q1,50+,Mid-Range,Low
+CSV_00225,2022-03-23,London,14 Oxford St,Tv,8,1086.6263229376675,Male,29,Credit Card,CSV,8693.01058350134,2022,3,March,Q1,26-35,Luxury,High
+CSV_00226,2022-02-17,Edinburgh,19 Princes St,Smartphone,7,97.17212114611976,Male,21,Debit Card,CSV,680.2048480228384,2022,2,February,Q1,18-25,Budget,Low
+CSV_00227,2023-01-25,Bristol,6 Cabot Circus,Tv,1,1077.983696214133,Female,43,Credit Card,CSV,1077.983696214133,2023,1,January,Q1,36-50,Luxury,Medium
+CSV_00228,2023-11-03,Edinburgh,3 Royal Mile,Tablet,7,125.95766939703913,Female,45,Cash,CSV,881.7036857792739,2023,11,November,Q4,36-50,Budget,Low
+CSV_00229,2023-12-21,Edinburgh,19 Princes St,Smartphone,3,866.1615720644446,Female,25,Debit Card,CSV,2598.484716193334,2023,12,December,Q4,18-25,Premium,Medium
+CSV_00230,2022-03-17,Birmingham,10 Bullring,Tv,3,1067.142031730662,Male,22,Credit Card,CSV,3201.426095191986,2022,3,March,Q1,18-25,Luxury,Medium
+CSV_00231,2023-12-26,London,8 Canary Wharf,Tablet,9,735.1248055657022,Male,39,Cash,CSV,6616.12325009132,2023,12,December,Q4,36-50,Premium,High
+CSV_00232,2023-05-15,Manchester,5 Arndale Centre,Headphones,2,271.2891835218496,Female,50,Cash,CSV,542.5783670436992,2023,5,May,Q2,36-50,Budget,Low
+CSV_00233,2022-04-19,London,22 Kings Road,Headphones,8,366.33746159007023,Female,43,Debit Card,CSV,2930.699692720562,2022,4,April,Q2,36-50,Mid-Range,Medium
+CSV_00235,2022-04-04,Bristol,44 Clifton Rd,Tv,2,173.13338129996828,Male,47,Cash,CSV,346.26676259993656,2022,4,April,Q2,36-50,Budget,Low
+CSV_00236,2022-06-29,Birmingham,7 Broad St,Tv,4,1137.6843869838194,Male,40,Credit Card,CSV,4550.737547935278,2022,6,June,Q2,36-50,Luxury,Medium
+CSV_00237,2023-01-02,London,14 Oxford St,Tv,4,1173.6118438836534,Male,51,Cash,CSV,4694.4473755346135,2023,1,January,Q1,50+,Luxury,Medium
+CSV_00238,2022-03-13,London,22 Kings Road,Tablet,9,177.5936805680352,Male,60,Credit Card,CSV,1598.343125112317,2022,3,March,Q1,50+,Budget,Medium
+CSV_00239,2022-09-30,Birmingham,10 Bullring,Smartphone,7,279.09331985063784,Male,38,Cash,CSV,1953.653238954465,2022,9,September,Q3,36-50,Budget,Medium
+CSV_00240,2022-08-21,Bristol,6 Cabot Circus,Laptop,3,275.0809600184235,Male,41,Cash,CSV,825.2428800552706,2022,8,August,Q3,36-50,Budget,Low
+CSV_00241,2023-10-30,Birmingham,10 Bullring,Headphones,2,878.3417779610573,Male,55,Credit Card,CSV,1756.6835559221147,2023,10,October,Q4,50+,Premium,Medium
+CSV_00242,2022-08-06,Birmingham,10 Bullring,Headphones,4,350.5856673690108,Female,30,Credit Card,CSV,1402.3426694760433,2022,8,August,Q3,26-35,Mid-Range,Medium
+CSV_00243,2023-05-09,London,22 Kings Road,Tv,4,399.0070972219604,Male,63,Debit Card,CSV,1596.0283888878416,2023,5,May,Q2,50+,Mid-Range,Medium
+CSV_00244,2023-09-01,London,22 Kings Road,Tablet,2,1475.7531903473505,Female,33,Credit Card,CSV,2951.506380694701,2023,9,September,Q3,26-35,Luxury,Medium
+CSV_00245,2022-07-03,Edinburgh,19 Princes St,Tablet,9,336.71999157038056,Male,31,Cash,CSV,3030.479924133425,2022,7,July,Q3,26-35,Mid-Range,Medium
+CSV_00246,2023-05-25,Manchester,31 Deansgate,Tv,3,959.0618122192184,Female,37,Credit Card,CSV,2877.1854366576554,2023,5,May,Q2,36-50,Premium,Medium
+CSV_00247,2022-10-10,Birmingham,7 Broad St,Smartphone,8,1154.729878984427,Male,29,Cash,CSV,9237.839031875415,2022,10,October,Q4,26-35,Luxury,High
+CSV_00248,2023-03-10,Edinburgh,19 Princes St,Headphones,2,1111.9431127211485,Female,40,Debit Card,CSV,2223.886225442297,2023,3,March,Q1,36-50,Luxury,Medium
+CSV_00249,2023-01-13,London,14 Oxford St,Tv,2,587.9321916477147,Male,69,Credit Card,CSV,1175.8643832954294,2023,1,January,Q1,50+,Mid-Range,Medium
